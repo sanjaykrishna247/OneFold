@@ -1,0 +1,49 @@
+:root {
+  /* Stone, the one OneFold palette (CLAUDE.md section 9). */
+  --ink: #2b2926;
+  --paper: #f1eeea;
+  --sheet: #fffefc;
+  --rule: #d0c9bf;
+  --stamp: #a83c12;
+  --seal: #2c6038;
+  --brass: #8f6000;
+  --flag: #a01f45;
+  --marketing: #5d4080;
+  --pitch: #6b4a2c;
+  --frame: #d6cec2;
+  --on-frame: #2b2926;
+  --folder: #3d3a36;
+  --on-folder: #f7f3ed;
+  --wash: #e3ddd3;
+
+  /* Derived from the tokens above, so contrast stays at AA on sheet and paper. */
+  --ink-soft: color-mix(in srgb, var(--ink) 78%, var(--paper));
+  --rule-strong: color-mix(in srgb, var(--ink) 48%, var(--paper));
+  --brass-text: color-mix(in srgb, var(--brass) 72%, var(--ink));
+
+  /* The 3D office (components/boardroom/office): people, wood and the window sky. */
+  --skin-1: #e0ac7e;
+  --skin-2: #c68a5c;
+  --skin-3: #a86f45;
+  --skin-4: #8a5a36;
+  --skin-5: #6e4429;
+  --skin-6: #b97c52;
+  --hair-black: #1e1a17;
+  --hair-brown: #3e2b20;
+  --hair-grey: #b4aea6;
+  --walnut: #6b4a2c;
+  --walnut-dark: #4a3220;
+  --customers: #2f5d8a;
+  --investors: #1e6b6b;
+  --sky-morning: #f2d6b3;
+  --sky-day: #b9d3e3;
+  --sky-evening: #e39c6e;
+  --sky-night: #2d3646;
+  --sticky: #f3e2a0;
+
+  --ink-blend: multiply;
+  --font-ui: "Familjen Grotesk Variable", system-ui, sans-serif;
+  --font-doc: "Source Serif 4 Variable", Georgia, serif;
+  /* Big gauge figures. Segoe UI ships with Windows; Macs fall back to the system face (San Francisco). */
+  --font-figure: "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}

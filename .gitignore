@@ -1,0 +1,28 @@
+.env
+.venv
+node_modules
+dist
+storage/
+.DS_Store
+*.tsbuildinfo
+__pycache__/
+.pytest_cache/
+
+# Secrets and local data: never commit
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.log
+.claude/settings.local.json
+*.pem
+*.key
+.coverage
+htmlcov/
+test-results/
+playwright-report/
+
+# Personal college documents
+Mini Project Report*.pdf

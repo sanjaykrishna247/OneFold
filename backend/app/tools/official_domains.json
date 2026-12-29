@@ -1,0 +1,8 @@
+{
+  "_note": "Official Indian sources Legal and Scheme matcher may read live. Subdomains are allowed (www., foscos., seedfund.). Checked 2026-12-24: each answers over HTTP; mca.gov.in and indiacode.nic.in refuse plain bots, Firecrawl reads them.",
+  "domains": [
+    "indiacode.nic.in", "egazette.gov.in", "mca.gov.in", "gst.gov.in", "cbic-gst.gov.in", "fssai.gov.in",
+    "foscos.fssai.gov.in", "udyamregistration.gov.in", "startupindia.gov.in", "meity.gov.in", "labour.gov.in",
+    "tn.gov.in", "startuptn.in", "msme.gov.in"
+  ]
+}

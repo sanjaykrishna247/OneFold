@@ -1,0 +1,4696 @@
+{
+ "stages": [
+  {
+   "key": "idea",
+   "label": "Idea",
+   "goal": "Put the whole business on one page"
+  },
+  {
+   "key": "validate",
+   "label": "Validate",
+   "goal": "Hear what customers would really say"
+  },
+  {
+   "key": "register",
+   "label": "Register",
+   "goal": "Choose a company type and register in the right order"
+  },
+  {
+   "key": "comply",
+   "label": "Comply",
+   "goal": "Know what to file each year and protect customer data"
+  },
+  {
+   "key": "launch",
+   "label": "Launch",
+   "goal": "Build the brand, the page and the first 30 days"
+  },
+  {
+   "key": "grow",
+   "label": "Grow",
+   "goal": "Find schemes and get ready for investors"
+  }
+ ],
+ "sources": {
+  "mca": {
+   "id": "mca",
+   "title": "Ministry of Corporate Affairs",
+   "source_url": "https://www.mca.gov.in",
+   "verified_on": null
+  },
+  "fssai": {
+   "id": "fssai",
+   "title": "FSSAI licensing (FoSCoS)",
+   "source_url": "https://foscos.fssai.gov.in",
+   "verified_on": null
+  },
+  "organic": {
+   "id": "organic",
+   "title": "FSSAI Jaivik Bharat",
+   "source_url": "https://jaivikbharat.fssai.gov.in",
+   "verified_on": null
+  },
+  "gst": {
+   "id": "gst",
+   "title": "GST portal",
+   "source_url": "https://www.gst.gov.in",
+   "verified_on": null
+  },
+  "udyam": {
+   "id": "udyam",
+   "title": "Udyam registration",
+   "source_url": "https://udyamregistration.gov.in",
+   "verified_on": null
+  },
+  "dpiit": {
+   "id": "dpiit",
+   "title": "Startup India",
+   "source_url": "https://www.startupindia.gov.in",
+   "verified_on": null
+  },
+  "seedfund": {
+   "id": "seedfund",
+   "title": "Startup India Seed Fund",
+   "source_url": "https://seedfund.startupindia.gov.in",
+   "verified_on": null
+  },
+  "startuptn": {
+   "id": "startuptn",
+   "title": "StartupTN",
+   "source_url": "https://startuptn.in",
+   "verified_on": null
+  },
+  "dpdp": {
+   "id": "dpdp",
+   "title": "Ministry of Electronics and IT",
+   "source_url": "https://www.meity.gov.in",
+   "verified_on": null
+  }
+ },
+ "faq": [
+  {
+   "question": "Which licence do I need to sell packaged snacks?",
+   "words": [
+    "licence",
+    "license",
+    "fssai",
+    "food",
+    "snack"
+   ],
+   "answer": "A food business needs to register or get a licence through FSSAI before it sells. Which category applies depends on the size of your business, so check the current limits on the official portal and keep your kitchen address and product list ready.",
+   "cites": [
+    "fssai"
+   ]
+  },
+  {
+   "question": "Can I put “organic” on the packet?",
+   "words": [
+    "organic",
+    "label",
+    "packet",
+    "claim"
+   ],
+   "answer": "Not yet. Organic is a regulated claim on food in India. Confirm which certification you need before you print anything, and use “millet” or “roasted” until then.",
+   "cites": [
+    "organic",
+    "fssai"
+   ]
+  },
+  {
+   "question": "Do I need GST from day one?",
+   "words": [
+    "gst",
+    "tax"
+   ],
+   "answer": "It depends on your turnover, what you sell and whether you sell through online marketplaces. The rules change, so check the GST portal and confirm with a CA before your first sale.",
+   "cites": [
+    "gst"
+   ]
+  },
+  {
+   "question": "Which company type should I choose?",
+   "words": [
+    "company type",
+    "private limited",
+    "pvt",
+    "llp",
+    "proprietor",
+    "register"
+   ],
+   "answer": "A private limited company suits founders who plan to raise money or share ownership, because ownership is held in shares. If you plan to stay small and fund it yourself, ask a CA to compare it with an LLP or a sole proprietorship.",
+   "cites": [
+    "mca"
+   ]
+  },
+  {
+   "question": "What is Udyam registration for?",
+   "words": [
+    "udyam",
+    "msme",
+    "small enterprise"
+   ],
+   "answer": "Udyam is the government registration for micro, small and medium enterprises. Many small business schemes ask for it. Check the current conditions on the official portal.",
+   "cites": [
+    "udyam"
+   ]
+  },
+  {
+   "question": "What should a privacy policy cover?",
+   "words": [
+    "privacy",
+    "data",
+    "consent",
+    "personal"
+   ],
+   "answer": "Say what personal information you collect, why you need it, and how people can see, correct or delete it. Ask for consent clearly. Have a lawyer review the policy before you publish it.",
+   "cites": [
+    "dpdp"
+   ]
+  },
+  {
+   "question": "How do I get startup recognition?",
+   "words": [
+    "recognition",
+    "dpiit",
+    "startup india"
+   ],
+   "answer": "Apply through the Startup India portal with your company documents and a short note on what is new about your business. Check the current conditions there before you apply.",
+   "cites": [
+    "dpiit"
+   ]
+  }
+ ],
+ "sample": {
+  "documents": [
+   {
+    "id": "lean-canvas",
+    "stage": "idea",
+    "agent": "strategy",
+    "segment": "strategy",
+    "title": "Lean canvas and first customer",
+    "content": {
+     "why": "A lean canvas puts the whole business on one page, so weak spots show before you spend money. Each box is a guess. The ones you are least sure of are the ones to test first. For a snack brand, the riskiest guess is usually repeat purchase: people try new snacks easily but return to only a few.",
+     "how": [
+      "Read the problem and customer boxes first. Change anything that does not match people you know.",
+      "Mark the two boxes you feel least sure about.",
+      "Ask the five validation questions to ten people who buy packaged snacks every week.",
+      "Write down their exact words. You will reuse them on the packet and the website."
+     ],
+     "blocks": [
+      {
+       "type": "canvas",
+       "cells": [
+        {
+         "area": "problem",
+         "title": "Problem",
+         "items": [
+          "Evening snacks at home are mostly fried",
+          "Healthy options taste like a compromise",
+          "Hard to tell which millet brands are honest"
+         ]
+        },
+        {
+         "area": "solution",
+         "title": "Solution",
+         "items": [
+          "Roasted millet snacks in familiar Tamil flavours",
+          "Short ingredient list on the front"
+         ]
+        },
+        {
+         "area": "value",
+         "title": "Unique value",
+         "items": [
+          "The murukku taste you grew up with, made from millet and roasted"
+         ]
+        },
+        {
+         "area": "edge",
+         "title": "Unfair advantage",
+         "items": [
+          "Direct buying from millet growers near Coimbatore"
+         ]
+        },
+        {
+         "area": "customers",
+         "title": "Customers",
+         "items": [
+          "Working parents, 28 to 42",
+          "Fitness-minded office staff"
+         ]
+        },
+        {
+         "area": "metrics",
+         "title": "Key metrics",
+         "items": [
+          "Second order within 30 days",
+          "Cost to win one customer"
+         ]
+        },
+        {
+         "area": "channels",
+         "title": "Channels",
+         "items": [
+          "Instagram and WhatsApp orders",
+          "Organic stores in RS Puram"
+         ]
+        },
+        {
+         "area": "costs",
+         "title": "Costs",
+         "items": [
+          "Grain and packing",
+          "Shared kitchen rent",
+          "Delivery"
+         ]
+        },
+        {
+         "area": "revenue",
+         "title": "Revenue",
+         "items": [
+          "Single packs",
+          "Monthly family box"
+         ]
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Your first customer"
+      },
+      {
+       "type": "text",
+       "text": "Priya is a working parent in Coimbatore. She packs school snacks on weekday mornings, reads the back of the packet, and finds new brands through other parents on WhatsApp. She will pay a little more if her children actually finish the packet."
+      },
+      {
+       "type": "heading",
+       "text": "Five questions to ask real customers"
+      },
+      {
+       "type": "list",
+       "items": [
+        "What did your family snack on yesterday evening?",
+        "When did you last try a new snack brand, and did you buy it again?",
+        "What made you put a healthy snack back on the shelf?",
+        "Where do you usually buy snacks for the week?",
+        "What would you expect to pay for a pack that lasts two evenings?"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "positioning",
+    "stage": "validate",
+    "agent": "strategy",
+    "segment": "strategy",
+    "title": "Positioning after customer feedback",
+    "content": {
+     "why": "Positioning is the one idea you want people to remember. The customer panel liked the taste story far more than the health story, so leading with “healthy” would put you in the aisle people avoid. This revision moves taste to the front and lets the ingredient list prove the rest.",
+     "how": [
+      "Say the new one-line pitch aloud to five people and ask them to repeat it back.",
+      "Run a small tasting with two pack sizes and note which one people pick up.",
+      "Change the canvas if real customers disagree with the simulated panel."
+     ],
+     "blocks": [
+      {
+       "type": "text",
+       "text": "Crunchy, familiar Tamil snacks that happen to be made from roasted millet."
+      },
+      {
+       "type": "heading",
+       "text": "What changed"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Before",
+        "After",
+        "Because"
+       ],
+       "rows": [
+        [
+         "Healthy millet snacks",
+         "Familiar snacks, made from millet",
+         "Three of five personas skip food labelled healthy"
+        ],
+        [
+         "One 200 g pack",
+         "Trial pack and family pack",
+         "Price-sensitive buyers want a small first purchase"
+        ],
+        [
+         "Sell everywhere",
+         "Coimbatore first",
+         "Delivery cost is easier to control in one city"
+        ]
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Still to prove with real people"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Will a family reorder within a month?",
+        "Does the trial pack bring buyers to the family pack?"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "registration",
+    "stage": "register",
+    "agent": "compliance",
+    "segment": "legal",
+    "title": "Company type and registration checklist",
+    "content": {
+     "why": "Registering a company separates you from the business. If something goes wrong, the company is responsible first, not your savings. The order matters too: a food licence, tax registration and bank account all ask for the business’s name and address, so the company usually comes first.",
+     "how": [
+      "Pick two or three company names and check that they are free on the MCA portal.",
+      "Collect identity proof, address proof and photographs for every director.",
+      "Follow the checklist in order. Each step needs a document from the one before it.",
+      "Book one hour with a CA to review the file before you submit anything."
+     ],
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "Recommended: private limited company"
+      },
+      {
+       "type": "text",
+       "text": "It suits a brand that plans to raise money or bring in a co-founder, because ownership is held in shares. If you plan to stay small and fund it yourself, ask your CA whether an LLP or a sole proprietorship would cost less to run.",
+       "cites": [
+        "mca"
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Registrations, in order"
+      },
+      {
+       "type": "steps",
+       "items": [
+        {
+         "title": "Register the company",
+         "detail": "Director identity proofs, registered office address, proposed names. Verify time and fees on the official portal.",
+         "cites": [
+          "mca"
+         ]
+        },
+        {
+         "title": "Get the food business licence",
+         "detail": "Kitchen address, product list, food safety plan. The category depends on your size, so verify it on the official portal.",
+         "cites": [
+          "fssai"
+         ]
+        },
+        {
+         "title": "Check whether you need GST registration",
+         "detail": "Company PAN, address proof, bank details. Rules differ for online sales, so confirm with a CA.",
+         "cites": [
+          "gst"
+         ]
+        },
+        {
+         "title": "Register as a small enterprise on Udyam",
+         "detail": "Aadhaar and PAN details. Many small business benefits ask for this.",
+         "cites": [
+          "udyam"
+         ]
+        },
+        {
+         "title": "Apply for startup recognition",
+         "detail": "Company documents and a short note on what is new about the business.",
+         "cites": [
+          "dpiit"
+         ]
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Check before you print any packets"
+      },
+      {
+       "type": "text",
+       "text": "“Organic” is a regulated claim on food labels in India. Do not use it in the brand name or on the packet until you have confirmed what certification it needs.",
+       "cites": [
+        "organic"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "calendar",
+    "stage": "comply",
+    "agent": "compliance",
+    "segment": "legal",
+    "title": "Yearly compliance calendar",
+    "content": {
+     "why": "Registering is the start, not the finish. A company has to file returns, hold meetings and renew licences even in a year with no sales. Missing a filing is one of the most common ways new founders lose money, and a calendar on the wall prevents most of it.",
+     "how": [
+      "Ask your CA to write the exact due dates next to each line.",
+      "Add a reminder two weeks before each date.",
+      "Keep every receipt and acknowledgement in this file."
+     ],
+     "blocks": [
+      {
+       "type": "table",
+       "head": [
+        "What",
+        "How often",
+        "Due date",
+        "Who helps"
+       ],
+       "rows": [
+        [
+         "Company annual filings",
+         "Yearly",
+         "Verify on the MCA portal",
+         "CA or company secretary"
+        ],
+        [
+         "Income tax return",
+         "Yearly",
+         "Verify on the income tax portal",
+         "CA"
+        ],
+        [
+         "GST returns, if registered",
+         "Verify on the GST portal",
+         "Verify on the GST portal",
+         "CA"
+        ],
+        [
+         "Food licence renewal",
+         "As printed on the licence",
+         "Verify on the FoSCoS portal",
+         "You"
+        ],
+        [
+         "Board meetings and minutes",
+         "Through the year",
+         "Confirm with your CA",
+         "Company secretary"
+        ]
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Not covered by the knowledge base yet"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Local trade licence rules for Coimbatore",
+        "Labour registrations once you hire staff"
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Use these portals to confirm each date.",
+       "cites": [
+        "mca",
+        "gst",
+        "fssai"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "privacy",
+    "stage": "comply",
+    "agent": "compliance",
+    "segment": "legal",
+    "title": "Privacy policy draft",
+    "content": {
+     "why": "Your website will collect names, phone numbers and addresses to deliver orders. Customers should know what you keep and why. A short, honest policy builds trust, and Indian data protection law expects you to ask for consent clearly.",
+     "how": [
+      "Delete any line that is not true for your website.",
+      "Add a real contact email for privacy questions.",
+      "Ask a lawyer to review it before you publish."
+     ],
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "What we collect"
+      },
+      {
+       "type": "text",
+       "text": "Your name, phone number and delivery address when you place an order. We do not store card details."
+      },
+      {
+       "type": "heading",
+       "text": "Why we collect it"
+      },
+      {
+       "type": "text",
+       "text": "To pack and deliver your order, answer your questions, and send offers only if you agree to receive them."
+      },
+      {
+       "type": "heading",
+       "text": "Your choices"
+      },
+      {
+       "type": "text",
+       "text": "You can ask us to show, correct or delete your information at any time by writing to us.",
+       "cites": [
+        "dpdp"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "brand-brief",
+    "stage": "launch",
+    "agent": "marketing",
+    "segment": "marketing",
+    "title": "Brand brief",
+    "content": {
+     "why": "A brand is what people expect before they open the packet. Deciding the voice, colours and promise once means every post, label and reply feels like the same company. It also makes design work faster and cheaper.",
+     "how": [
+      "Read the voice examples aloud. Change any line you would never say.",
+      "Share this page with anyone who designs or writes for you.",
+      "Choose a logo in the pitch kit."
+     ],
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "Our promise"
+      },
+      {
+       "type": "text",
+       "text": "Snacks your grandmother would recognise, with an ingredient list you can read in one breath."
+      },
+      {
+       "type": "heading",
+       "text": "How we sound"
+      },
+      {
+       "type": "table",
+       "head": [
+        "We say",
+        "We do not say"
+       ],
+       "rows": [
+        [
+         "Roasted, not fried",
+         "Guilt-free superfood"
+        ],
+        [
+         "Made in Coimbatore",
+         "World-class quality"
+        ],
+        [
+         "Six ingredients. Here they are.",
+         "100% natural goodness"
+        ]
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Names to check"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Thinai & Co.",
+        "Kambu House",
+        "Evening Tin"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "landing-copy",
+    "stage": "launch",
+    "agent": "marketing",
+    "segment": "marketing",
+    "title": "Landing page copy",
+    "content": {
+     "why": "Most visitors decide in a few seconds whether a page is for them. The headline should name the thing and the reason to care. The customer panel trusted the page more once the ingredients moved above the price.",
+     "how": [
+      "Replace the sample price with your real one.",
+      "Add one clear photo of the open packet.",
+      "Send the page to five people and ask what the company sells."
+     ],
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "The murukku you grew up with, now made from millet"
+      },
+      {
+       "type": "text",
+       "text": "Roasted in small batches in Coimbatore. Six ingredients, all on the front of the packet."
+      },
+      {
+       "type": "heading",
+       "text": "Button"
+      },
+      {
+       "type": "text",
+       "text": "Order a trial pack"
+      },
+      {
+       "type": "heading",
+       "text": "Questions people ask"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Will my children like it? Start with the trial pack and see.",
+        "How long does it stay fresh? The date is printed on every packet.",
+        "Where do you deliver? Coimbatore for now."
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "launch-plan",
+    "stage": "launch",
+    "agent": "marketing",
+    "segment": "marketing",
+    "title": "30-day launch plan",
+    "content": {
+     "why": "A small budget works best when it is pointed at one city and one kind of customer. This plan spends the first two weeks earning conversations and only then pays for ads, so you already know which message works.",
+     "how": [
+      "Block one hour a day for posts and replies.",
+      "Track orders and repeat orders in one simple sheet.",
+      "Stop any channel that brings no orders after two weeks."
+     ],
+     "blocks": [
+      {
+       "type": "table",
+       "head": [
+        "Days",
+        "What you do",
+        "Where",
+        "What to watch"
+       ],
+       "rows": [
+        [
+         "1 to 7",
+         "Share the making of the first batch",
+         "Instagram",
+         "Replies and saves"
+        ],
+        [
+         "8 to 14",
+         "Tasting with two apartment groups",
+         "WhatsApp",
+         "Trial packs ordered"
+        ],
+        [
+         "15 to 21",
+         "Small ad test with the two best posts",
+         "Instagram",
+         "Cost per order"
+        ],
+        [
+         "22 to 30",
+         "Offer the family box to every buyer",
+         "WhatsApp",
+         "Second orders"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "pitch-kit",
+    "stage": "launch",
+    "agent": "pitch",
+    "segment": "governance",
+    "title": "Pitch kit",
+    "content": {
+     "why": "A pitch is a story with evidence. Investors and judges hear many in a day, so yours should be easy to retell in one sentence. Ten slides force you to keep only what matters.",
+     "how": [
+      "Practise the elevator pitch until it fits in 30 seconds.",
+      "Put real customer quotes on the traction slide.",
+      "Practise with the investor panel and fix what they push on."
+     ],
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "Elevator pitch"
+      },
+      {
+       "type": "text",
+       "text": "Families in Coimbatore want better evening snacks but do not want to give up the taste they know. We make roasted millet versions of familiar Tamil snacks, sold direct on WhatsApp and Instagram. We are starting in one city, with a trial pack that leads to a monthly family box."
+      },
+      {
+       "type": "heading",
+       "text": "Report outline"
+      },
+      {
+       "type": "list",
+       "items": [
+        "The problem and who has it",
+        "What we make",
+        "What customers told us",
+        "How we earn",
+        "Registration status",
+        "Launch plan and next steps"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "scheme-report",
+    "stage": "grow",
+    "agent": "scheme_matcher",
+    "segment": "governance",
+    "title": "Scheme shortlist",
+    "content": {
+     "why": "Government schemes can give a young company money, mentoring or easier loans. Each has its own conditions, and applying to the wrong one costs weeks. This shortlist compares your profile with each scheme so that you start with the likeliest.",
+     "how": [
+      "Finish startup recognition first. Other schemes may ask for it.",
+      "Open each official page and read the current conditions.",
+      "Apply to one scheme at a time, starting at the top."
+     ],
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        {
+         "title": "StartupTN programmes",
+         "detail": "You are based in Tamil Nadu. Check which programmes are open now.",
+         "cites": [
+          "startuptn"
+         ]
+        },
+        {
+         "title": "Startup India Seed Fund",
+         "detail": "Check the conditions on recognition and company age before applying.",
+         "cites": [
+          "seedfund"
+         ]
+        },
+        {
+         "title": "MSME support through Udyam",
+         "detail": "Complete Udyam registration, then review the support for food businesses.",
+         "cites": [
+          "udyam"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "investor-review",
+    "stage": "grow",
+    "agent": "investor_panel",
+    "segment": "governance",
+    "title": "Investor panel review",
+    "content": {
+     "why": "Hard questions are cheaper in practice than in the real room. The panel looks at your pitch from three sides: risk, scale and the Indian market. Where they push is where your evidence is thin.",
+     "how": [
+      "Answer the six questions in the investor room.",
+      "Rewrite the slide behind your weakest answer.",
+      "Practise again after your first twenty real orders."
+     ],
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "What is working"
+      },
+      {
+       "type": "list",
+       "items": [
+        "A clear first customer",
+        "Starting in one city keeps costs under control",
+        "Taste-first positioning is easy to remember"
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "What to fix"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Show repeat orders, not only first orders",
+        "Work out the profit on a trial pack after delivery",
+        "Explain what stops a large snack brand from copying you"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "script": {
+   "idea": [
+    {
+     "agent": "ceo",
+     "kind": "note",
+     "text": "File opened. We start by writing the whole business on one page, then find the first customer."
+    },
+    {
+     "agent": "strategy",
+     "kind": "proposal",
+     "text": "Lean canvas is ready. The riskiest guess is repeat purchase, so I wrote five questions to test it.",
+     "files": "lean-canvas"
+    }
+   ],
+   "validate": [
+    {
+     "agent": "customer_panel",
+     "kind": "note",
+     "text": "Five simulated customers read the canvas. Three said they skip snacks that are labelled healthy."
+    },
+    {
+     "agent": "customer_panel",
+     "kind": "question",
+     "text": "Can there be a smaller pack? Two of us would not risk a full-size pack the first time."
+    },
+    {
+     "agent": "strategy",
+     "kind": "revision",
+     "text": "Moved taste to the front of the pitch, added a trial pack and narrowed the launch to Coimbatore.",
+     "files": "positioning"
+    }
+   ],
+   "register": [
+    {
+     "agent": "strategy",
+     "kind": "note",
+     "text": "Handing over a food brand that sells direct, starts in one city and may raise money later."
+    },
+    {
+     "agent": "compliance",
+     "kind": "flag",
+     "text": "“Organic” is a regulated claim on food labels. Please do not print packets or register the brand name until we confirm what certification it needs."
+    },
+    {
+     "agent": "compliance",
+     "kind": "proposal",
+     "text": "Registration checklist is ready: five steps, with the food licence right after the company itself.",
+     "files": "registration"
+    }
+   ],
+   "comply": [
+    {
+     "agent": "compliance",
+     "kind": "proposal",
+     "text": "Yearly calendar is ready. Your CA should write the exact due dates beside each line.",
+     "files": "calendar"
+    },
+    {
+     "agent": "compliance",
+     "kind": "proposal",
+     "text": "Privacy policy draft is ready for the order page. Have a lawyer read it before you publish.",
+     "files": "privacy"
+    }
+   ],
+   "launch": [
+    {
+     "agent": "compliance",
+     "kind": "flag",
+     "text": "Marketing, please keep “organic” out of all copy for now, and make no health claims."
+    },
+    {
+     "agent": "marketing",
+     "kind": "proposal",
+     "text": "Brand brief is ready. It leads with taste and has no organic or health claims.",
+     "files": "brand-brief"
+    },
+    {
+     "agent": "customer_panel",
+     "kind": "note",
+     "text": "We read the page draft. Four of us wanted to see the ingredients before the price."
+    },
+    {
+     "agent": "marketing",
+     "kind": "revision",
+     "text": "Moved the ingredient list above the price and shortened the headline.",
+     "files": "landing-copy"
+    },
+    {
+     "agent": "marketing",
+     "kind": "proposal",
+     "text": "30-day plan is ready. No ad spend until the third week.",
+     "files": "launch-plan"
+    },
+    {
+     "agent": "pitch",
+     "kind": "proposal",
+     "text": "Pitch kit is ready with ten slides and three logo directions to choose from.",
+     "files": "pitch-kit"
+    }
+   ],
+   "grow": [
+    {
+     "agent": "scheme_matcher",
+     "kind": "proposal",
+     "text": "Three schemes are worth checking. Start with the StartupTN programmes.",
+     "files": "scheme-report"
+    },
+    {
+     "agent": "investor_panel",
+     "kind": "question",
+     "text": "We like the first customer. What stops a large snack brand from copying this in six months?"
+    },
+    {
+     "agent": "investor_panel",
+     "kind": "proposal",
+     "text": "Review is ready. Repeat orders are the evidence we would want to see next.",
+     "files": "investor-review"
+    }
+   ]
+  },
+  "pitch": {
+   "slides": [
+    {
+     "n": 1,
+     "title": "Opening",
+     "headline": "The snacks you grew up with, made from millet",
+     "bullets": [
+      "Roasted in Coimbatore",
+      "Sold direct to families"
+     ],
+     "speaker_notes": "Pass a packet around before you say anything.",
+     "why_this_slide": "People remember what they tasted."
+    },
+    {
+     "n": 2,
+     "title": "Problem",
+     "headline": "Better snacks usually taste like a compromise",
+     "bullets": [
+      "Evening snacks are mostly fried",
+      "Healthy packets come back half full"
+     ],
+     "speaker_notes": "Tell Priya’s story about the lunchbox.",
+     "why_this_slide": "One real person is easier to believe than a market."
+    },
+    {
+     "n": 3,
+     "title": "Solution",
+     "headline": "Same crunch, different grain",
+     "bullets": [
+      "Familiar Tamil flavours",
+      "Roasted, not fried",
+      "Six ingredients on the front"
+     ],
+     "speaker_notes": "Hold up the front of the packet.",
+     "why_this_slide": "Shows the product is simple and real."
+    },
+    {
+     "n": 4,
+     "title": "Customer",
+     "headline": "Working parents who read the back of the packet",
+     "bullets": [
+      "28 to 42, in Coimbatore",
+      "Find brands through WhatsApp groups"
+     ],
+     "speaker_notes": "Explain why you start with one city.",
+     "why_this_slide": "A narrow start sounds more credible."
+    },
+    {
+     "n": 5,
+     "title": "Market",
+     "headline": "Start with one city, then follow the orders",
+     "bullets": [
+      "Coimbatore first",
+      "Then Tiruppur and Chennai"
+     ],
+     "speaker_notes": "Add your own count of households here.",
+     "why_this_slide": "Investors want to see how it grows."
+    },
+    {
+     "n": 6,
+     "title": "Competition",
+     "headline": "Between the local sweet shop and the big brand",
+     "bullets": [
+      "Shops are trusted but not packaged",
+      "Big brands are easy to find but fried"
+     ],
+     "speaker_notes": "Name two brands people in the room know.",
+     "why_this_slide": "Shows that you know the shelf."
+    },
+    {
+     "n": 7,
+     "title": "Business model",
+     "headline": "A trial pack leads to a monthly family box",
+     "bullets": [
+      "Trial pack wins the first order",
+      "Family box brings the profit"
+     ],
+     "speaker_notes": "Show the cost of one pack line by line.",
+     "why_this_slide": "Proves that each order can make money."
+    },
+    {
+     "n": 8,
+     "title": "Progress",
+     "headline": "What we have learned so far",
+     "bullets": [
+      "Replace with real tasting results",
+      "Replace with first orders"
+     ],
+     "speaker_notes": "Use real numbers only, even if small.",
+     "why_this_slide": "Evidence beats plans."
+    },
+    {
+     "n": 9,
+     "title": "Team",
+     "headline": "Who is building this",
+     "bullets": [
+      "Your name and what you know best",
+      "The skill you still need"
+     ],
+     "speaker_notes": "Say why you care about this food.",
+     "why_this_slide": "Early investors back people."
+    },
+    {
+     "n": 10,
+     "title": "Ask",
+     "headline": "What we need to reach the first hundred families",
+     "bullets": [
+      "Kitchen time and packing",
+      "Introductions to local stores"
+     ],
+     "speaker_notes": "Ask for one clear thing.",
+     "why_this_slide": "A clear ask gets a clear answer."
+    }
+   ],
+   "elevator_pitch": "Families in Coimbatore want better evening snacks but do not want to give up the taste they know. We make roasted millet versions of familiar Tamil snacks and sell them direct. We start in one city, with a trial pack that leads to a monthly family box.",
+   "deck_tool_prompt": "Create a 10-slide pitch deck for a roasted millet snack brand in Coimbatore. Slides: opening, problem, solution, customer, market, competition, business model, progress, team, ask. Use leaf green, turmeric and deep brown on white. Short headlines, at most three bullets per slide, warm food photography. Make no organic or health claims.",
+   "palette": [
+    {
+     "name": "Millet leaf",
+     "hex": "#35613C"
+    },
+    {
+     "name": "Turmeric",
+     "hex": "#D99A1C"
+    },
+    {
+     "name": "Roast",
+     "hex": "#5A3420"
+    },
+    {
+     "name": "Husk",
+     "hex": "#EFE3C4"
+    }
+   ],
+   "fonts": {
+    "heading": "Baloo Thambi 2",
+    "body": "Mukta"
+   },
+   "logos": [
+    {
+     "id": "ear",
+     "alt": "Logo option: an ear of millet growing out of a round seed",
+     "prompt": "Flat logo, single ear of millet rising from a round seed, leaf green"
+    },
+    {
+     "id": "kolam",
+     "alt": "Logo option: a kolam pattern of loops and dots",
+     "prompt": "Flat logo, kolam loops around dots, turmeric on brown"
+    },
+    {
+     "id": "tin",
+     "alt": "Logo option: a snack tin with a spiral murukku on the lid",
+     "prompt": "Flat logo, spiral murukku on a round tin lid, deep brown"
+    }
+   ],
+   "chosen_logo": null
+  },
+  "schemes": [
+   {
+    "id": "startuptn",
+    "scheme": "StartupTN programmes",
+    "authority": "Government of Tamil Nadu",
+    "status": "likely eligible",
+    "why": "You are based in Coimbatore and building a new product company. Programmes open and close through the year, so confirm what is open now.",
+    "benefits": "Listed on the StartupTN site. Amounts will appear here once the source is added to the knowledge base.",
+    "next_step": "Create a StartupTN profile and look for open calls.",
+    "cites": [
+     "startuptn"
+    ]
+   },
+   {
+    "id": "seedfund",
+    "scheme": "Startup India Seed Fund",
+    "authority": "Government of India",
+    "status": "check eligibility",
+    "why": "The scheme is aimed at early-stage startups, but you have not applied for startup recognition yet. Check the conditions on recognition and company age.",
+    "benefits": "Early-stage funding through approved incubators. Verify amounts on the official portal.",
+    "next_step": "Apply for startup recognition first, then pick an incubator near you.",
+    "cites": [
+     "seedfund",
+     "dpiit"
+    ]
+   },
+   {
+    "id": "msme",
+    "scheme": "MSME support through Udyam",
+    "authority": "Ministry of MSME",
+    "status": "check eligibility",
+    "why": "A small food business may qualify once it has a Udyam registration. Yours is still on the checklist.",
+    "benefits": "Support for small enterprises. Verify what applies to food businesses on the official portal.",
+    "next_step": "Finish the Udyam step in your registration checklist.",
+    "cites": [
+     "udyam"
+    ]
+   }
+  ]
+ },
+ "starter": {
+  "food": {
+   "documents_local": [
+    {
+     "id": "lean-canvas",
+     "stage": "idea",
+     "agent": "strategy",
+     "segment": "strategy",
+     "title": "Lean canvas and first customer",
+     "content": {
+      "why": "A lean canvas puts the whole business on one page, so weak spots show before you spend money. Every box is a guess. The ones you feel least sure about are the ones to test first.",
+      "how": [
+       "Replace anything that does not match people you know",
+       "Mark the two boxes you feel least sure about",
+       "Ask the five questions to ten real people",
+       "Write down their exact words to use later"
+      ],
+      "blocks": [
+       {
+        "type": "canvas",
+        "cells": [
+         {
+          "area": "problem",
+          "title": "Problem",
+          "items": [
+           "Good options are hard to find nearby",
+           "Labels are hard to trust"
+          ]
+         },
+         {
+          "area": "solution",
+          "title": "Solution",
+          "items": [
+           "{idea}"
+          ]
+         },
+         {
+          "area": "value",
+          "title": "Unique value",
+          "items": [
+           "Tastes familiar, with ingredients you can read"
+          ]
+         },
+         {
+          "area": "edge",
+          "title": "Unfair advantage",
+          "items": [
+           "You know {city} and can meet customers in person"
+          ]
+         },
+         {
+          "area": "customers",
+          "title": "Customers",
+          "items": [
+           "Families in {city}"
+          ]
+         },
+         {
+          "area": "metrics",
+          "title": "Key metrics",
+          "items": [
+           "Second order within 30 days",
+           "Profit on one pack"
+          ]
+         },
+         {
+          "area": "channels",
+          "title": "Channels",
+          "items": [
+           "WhatsApp and Instagram",
+           "Local stores"
+          ]
+         },
+         {
+          "area": "costs",
+          "title": "Costs",
+          "items": [
+           "Ingredients and packing",
+           "Kitchen",
+           "Delivery"
+          ]
+         },
+         {
+          "area": "revenue",
+          "title": "Revenue",
+          "items": [
+           "Single packs",
+           "Monthly box"
+          ]
+         }
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Your first customer"
+       },
+       {
+        "type": "text",
+        "text": "Picture a household that buys packaged food every week in {city}. Write down what they do today, what annoys them about it, and who they ask for advice."
+       },
+       {
+        "type": "heading",
+        "text": "Five questions to ask real customers"
+       },
+       {
+        "type": "list",
+        "items": [
+         "What did you buy last week in this category?",
+         "What made you pick that one?",
+         "When did you last try a new brand, and did you buy it again?",
+         "Where do you usually shop for this?",
+         "What would you expect to pay?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "positioning",
+     "stage": "validate",
+     "agent": "strategy",
+     "segment": "strategy",
+     "title": "Positioning after customer feedback",
+     "content": {
+      "why": "Positioning is the one idea you want people to remember. The simulated panel reacted to proof and price more than to big promises, so this version says less and shows more.",
+      "how": [
+       "Say the one-line pitch aloud to five people",
+       "Ask each person to repeat it back",
+       "Change the canvas if real customers disagree with the panel"
+      ],
+      "blocks": [
+       {
+        "type": "text",
+        "text": "{name}: {idea}."
+       },
+       {
+        "type": "heading",
+        "text": "What changed"
+       },
+       {
+        "type": "table",
+        "head": [
+         "Before",
+         "After",
+         "Because"
+        ],
+        "rows": [
+         [
+          "Everyone is a customer",
+          "Families in {city}",
+          "A narrow start is easier to reach and learn from"
+         ],
+         [
+          "One large pack",
+          "Trial pack first",
+          "New buyers want a small first step"
+         ],
+         [
+          "Big claims",
+          "Proof people can check",
+          "The panel did not trust promises"
+         ]
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Still to prove with real people"
+       },
+       {
+        "type": "list",
+        "items": [
+         "Will they order again within a month?",
+         "Will they pay the price you need?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "registration",
+     "stage": "register",
+     "agent": "compliance",
+     "segment": "legal",
+     "title": "Company type and registration checklist",
+     "content": {
+      "why": "Registering a company separates you from the business. If something goes wrong, the company is responsible first, not your savings. The order matters, because later steps ask for papers from the earlier ones.",
+      "how": [
+       "Pick two or three names and check that they are free on the MCA portal",
+       "Collect identity proof, address proof and photographs for every director",
+       "Follow the checklist in order",
+       "Book one hour with a CA to review the file before you submit anything"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "Recommended: private limited company"
+       },
+       {
+        "type": "text",
+        "text": "It suits a business that plans to raise money or bring in a co-founder, because ownership is held in shares. If you plan to stay small, ask your CA whether an LLP or a sole proprietorship would cost less to run.",
+        "cites": [
+         "mca"
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Registrations, in order"
+       },
+       {
+        "type": "steps",
+        "items": [
+         {
+          "title": "Register the company",
+          "detail": "Director identity proofs, registered office address, proposed names. Verify time and fees on the official portal.",
+          "cites": [
+           "mca"
+          ]
+         },
+         {
+          "title": "Get the food business licence",
+          "detail": "Kitchen address, product list, food safety plan. The category depends on your size, so verify it on the official portal.",
+          "cites": [
+           "fssai"
+          ]
+         },
+         {
+          "title": "Check whether you need GST registration",
+          "detail": "Company PAN, address proof, bank details. Confirm with a CA before your first sale.",
+          "cites": [
+           "gst"
+          ]
+         },
+         {
+          "title": "Register as a small enterprise on Udyam",
+          "detail": "Aadhaar and PAN details. Check which benefits apply to your kind of business.",
+          "cites": [
+           "udyam"
+          ]
+         },
+         {
+          "title": "Apply for startup recognition",
+          "detail": "Company documents and a short note on what is new about the business.",
+          "cites": [
+           "dpiit"
+          ]
+         }
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Check before you print any packets"
+       },
+       {
+        "type": "text",
+        "text": "Some words on food labels, such as “organic”, are regulated. Check every claim before you print it.",
+        "cites": [
+         "organic"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "calendar",
+     "stage": "comply",
+     "agent": "compliance",
+     "segment": "legal",
+     "title": "Yearly compliance calendar",
+     "content": {
+      "why": "Registering is the start, not the finish. A company has filings to make every year, even in a year with no sales. A calendar prevents most missed deadlines.",
+      "how": [
+       "Ask your CA to write the exact due dates beside each line",
+       "Add a reminder two weeks before each date",
+       "Keep every receipt in this file"
+      ],
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "What",
+         "How often",
+         "Due date",
+         "Who helps"
+        ],
+        "rows": [
+         [
+          "Company annual filings",
+          "Yearly",
+          "Verify on the MCA portal",
+          "CA or company secretary"
+         ],
+         [
+          "Income tax return",
+          "Yearly",
+          "Verify on the income tax portal",
+          "CA"
+         ],
+         [
+          "GST returns, if registered",
+          "Verify on the GST portal",
+          "Verify on the GST portal",
+          "CA"
+         ],
+         [
+          "Food licence renewal",
+          "As printed on the licence",
+          "Verify on the FoSCoS portal",
+          "You"
+         ],
+         [
+          "Board meetings and minutes",
+          "Through the year",
+          "Confirm with your CA",
+          "Company secretary"
+         ]
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Not covered by the knowledge base yet"
+       },
+       {
+        "type": "list",
+        "items": [
+         "Local licence rules for {city}",
+         "Labour registrations once you hire staff"
+        ]
+       },
+       {
+        "type": "text",
+        "text": "Use these portals to confirm each date.",
+        "cites": [
+         "mca",
+         "gst",
+         "fssai"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "privacy",
+     "stage": "comply",
+     "agent": "compliance",
+     "segment": "legal",
+     "title": "Privacy policy draft",
+     "content": {
+      "why": "People should know what you keep about them and why. A short, honest policy builds trust, and Indian data protection law expects clear consent.",
+      "how": [
+       "Delete any line that is not true for you",
+       "Add a real email address for privacy questions",
+       "Ask a lawyer to review it before you publish"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "What we collect"
+       },
+       {
+        "type": "text",
+        "text": "Your name, phone number and delivery address when you place an order."
+       },
+       {
+        "type": "heading",
+        "text": "Why we collect it"
+       },
+       {
+        "type": "text",
+        "text": "So that {name} can deliver your order and answer your questions."
+       },
+       {
+        "type": "heading",
+        "text": "Your choices"
+       },
+       {
+        "type": "text",
+        "text": "You can ask us to show, correct or delete your information at any time by writing to us.",
+        "cites": [
+         "dpdp"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "brand-brief",
+     "stage": "launch",
+     "agent": "marketing",
+     "segment": "marketing",
+     "title": "Brand brief",
+     "content": {
+      "why": "A brand is what people expect before they try you. Deciding the voice and promise once makes every post, page and reply feel like one company.",
+      "how": [
+       "Read the examples aloud and change any line you would never say",
+       "Share this page with anyone who designs or writes for you",
+       "Choose a logo in the pitch kit"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "Our promise"
+       },
+       {
+        "type": "text",
+        "text": "Food you recognise, made by people you can meet."
+       },
+       {
+        "type": "heading",
+        "text": "How we sound"
+       },
+       {
+        "type": "table",
+        "head": [
+         "We say",
+         "We do not say"
+        ],
+        "rows": [
+         [
+          "Here is what is inside",
+          "100% natural goodness"
+         ],
+         [
+          "Made in {city}",
+          "World-class quality"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "landing-copy",
+     "stage": "launch",
+     "agent": "marketing",
+     "segment": "marketing",
+     "title": "Landing page copy",
+     "content": {
+      "why": "Most visitors decide in a few seconds whether a page is for them. Say what it is, who it is for and what to do next.",
+      "how": [
+       "Add your real price",
+       "Add one clear photo or screenshot",
+       "Send the page to five people and ask what the company sells"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "{idea}"
+       },
+       {
+        "type": "text",
+        "text": "Made in small batches in {city}. Every ingredient is listed on the front."
+       },
+       {
+        "type": "heading",
+        "text": "Button"
+       },
+       {
+        "type": "text",
+        "text": "Order a trial pack"
+       },
+       {
+        "type": "heading",
+        "text": "Questions people ask"
+       },
+       {
+        "type": "list",
+        "items": [
+         "What is inside?",
+         "How long does it stay fresh?",
+         "Do you deliver outside {city}?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "launch-plan",
+     "stage": "launch",
+     "agent": "marketing",
+     "segment": "marketing",
+     "title": "30-day launch plan",
+     "content": {
+      "why": "A small budget works best when it is pointed at one place and one kind of customer. This plan earns conversations first and pays for ads only after you know which message works.",
+      "how": [
+       "Block one hour a day for posts and replies",
+       "Track every order or sign-up in one simple sheet",
+       "Stop any channel that brings nothing after two weeks"
+      ],
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Days",
+         "What you do",
+         "Where",
+         "What to watch"
+        ],
+        "rows": [
+         [
+          "1 to 7",
+          "Share how the first batch is made",
+          "Instagram",
+          "Replies"
+         ],
+         [
+          "8 to 14",
+          "Run two small tastings",
+          "In person, {city}",
+          "Trial packs ordered"
+         ],
+         [
+          "15 to 21",
+          "Small ad test with your two best posts",
+          "Instagram",
+          "Cost per order"
+         ],
+         [
+          "22 to 30",
+          "Offer a monthly box to every buyer",
+          "WhatsApp",
+          "Second orders"
+         ]
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "A starting split for your ₹1,00,00,00,000"
+       },
+       {
+        "type": "table",
+        "head": [
+         "Use",
+         "Amount"
+        ],
+        "rows": [
+         [
+          "First batches and packing",
+          "₹45,00,00,000"
+         ],
+         [
+          "Registration and advice",
+          "₹20,00,00,000"
+         ],
+         [
+          "Marketing tests",
+          "₹15,00,00,000"
+         ],
+         [
+          "Kept aside for surprises",
+          "₹20,00,00,000"
+         ]
+        ]
+       },
+       {
+        "type": "text",
+        "text": "These are round starting shares, not quotes. Change them as real prices come in."
+       }
+      ]
+     }
+    },
+    {
+     "id": "pitch-kit",
+     "stage": "launch",
+     "agent": "pitch",
+     "segment": "governance",
+     "title": "Pitch kit",
+     "content": {
+      "why": "A pitch is a story with evidence. Yours should be easy to retell in one sentence.",
+      "how": [
+       "Practise the pitch until it fits in 30 seconds",
+       "Put real customer quotes on the progress slide",
+       "Practise in the investor room and fix your weakest answer"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "Elevator pitch"
+       },
+       {
+        "type": "text",
+        "text": "Families in {city} want food they can trust without giving up taste. {name} offers this: {idea}. We start in one city, with a small trial pack that leads to a monthly order."
+       },
+       {
+        "type": "heading",
+        "text": "Report outline"
+       },
+       {
+        "type": "list",
+        "items": [
+         "The problem and who has it",
+         "What we make",
+         "What customers told us",
+         "How we earn",
+         "Registration status",
+         "Launch plan and next steps"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "scheme-report",
+     "stage": "grow",
+     "agent": "scheme_matcher",
+     "segment": "governance",
+     "title": "Scheme shortlist",
+     "content": {
+      "why": "Government schemes can bring money, mentoring or easier loans. Each has its own conditions, so start with the likeliest one.",
+      "how": [
+       "Finish startup recognition first",
+       "Open each official page and read the current conditions",
+       "Apply to one scheme at a time"
+      ],
+      "blocks": [
+       {
+        "type": "steps",
+        "items": [
+         {
+          "title": "StartupTN programmes",
+          "detail": "Create a StartupTN profile and look for open calls.",
+          "cites": [
+           "startuptn"
+          ]
+         },
+         {
+          "title": "Startup India Seed Fund",
+          "detail": "Apply for startup recognition first, then pick an incubator near you.",
+          "cites": [
+           "seedfund",
+           "dpiit"
+          ]
+         },
+         {
+          "title": "MSME support through Udyam",
+          "detail": "Finish the Udyam step in your registration checklist.",
+          "cites": [
+           "udyam"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "investor-review",
+     "stage": "grow",
+     "agent": "investor_panel",
+     "segment": "governance",
+     "title": "Investor panel review",
+     "content": {
+      "why": "Hard questions are cheaper in practice than in the real room. Where the panel pushes is where your evidence is thin.",
+      "how": [
+       "Answer the six questions in the investor room",
+       "Rewrite the slide behind your weakest answer",
+       "Practise again with numbers from real customers"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "What is working"
+       },
+       {
+        "type": "list",
+        "items": [
+         "One clear first customer",
+         "A focused start in {city}"
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "What to fix"
+       },
+       {
+        "type": "list",
+        "items": [
+         "Show repeat orders, not only first orders",
+         "Work out what you earn from one customer",
+         "Explain what is hard to copy"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "documents_other": [
+    {
+     "id": "lean-canvas",
+     "stage": "idea",
+     "agent": "strategy",
+     "segment": "strategy",
+     "title": "Lean canvas and first customer",
+     "content": {
+      "why": "A lean canvas puts the whole business on one page, so weak spots show before you spend money. Every box is a guess. The ones you feel least sure about are the ones to test first.",
+      "how": [
+       "Replace anything that does not match people you know",
+       "Mark the two boxes you feel least sure about",
+       "Ask the five questions to ten real people",
+       "Write down their exact words to use later"
+      ],
+      "blocks": [
+       {
+        "type": "canvas",
+        "cells": [
+         {
+          "area": "problem",
+          "title": "Problem",
+          "items": [
+           "Good options are hard to find nearby",
+           "Labels are hard to trust"
+          ]
+         },
+         {
+          "area": "solution",
+          "title": "Solution",
+          "items": [
+           "{idea}"
+          ]
+         },
+         {
+          "area": "value",
+          "title": "Unique value",
+          "items": [
+           "Tastes familiar, with ingredients you can read"
+          ]
+         },
+         {
+          "area": "edge",
+          "title": "Unfair advantage",
+          "items": [
+           "You know {city} and can meet customers in person"
+          ]
+         },
+         {
+          "area": "customers",
+          "title": "Customers",
+          "items": [
+           "Families in {city}"
+          ]
+         },
+         {
+          "area": "metrics",
+          "title": "Key metrics",
+          "items": [
+           "Second order within 30 days",
+           "Profit on one pack"
+          ]
+         },
+         {
+          "area": "channels",
+          "title": "Channels",
+          "items": [
+           "WhatsApp and Instagram",
+           "Local stores"
+          ]
+         },
+         {
+          "area": "costs",
+          "title": "Costs",
+          "items": [
+           "Ingredients and packing",
+           "Kitchen",
+           "Delivery"
+          ]
+         },
+         {
+          "area": "revenue",
+          "title": "Revenue",
+          "items": [
+           "Single packs",
+           "Monthly box"
+          ]
+         }
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Your first customer"
+       },
+       {
+        "type": "text",
+        "text": "Picture a household that buys packaged food every week in {city}. Write down what they do today, what annoys them about it, and who they ask for advice."
+       },
+       {
+        "type": "heading",
+        "text": "Five questions to ask real customers"
+       },
+       {
+        "type": "list",
+        "items": [
+         "What did you buy last week in this category?",
+         "What made you pick that one?",
+         "When did you last try a new brand, and did you buy it again?",
+         "Where do you usually shop for this?",
+         "What would you expect to pay?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "positioning",
+     "stage": "validate",
+     "agent": "strategy",
+     "segment": "strategy",
+     "title": "Positioning after customer feedback",
+     "content": {
+      "why": "Positioning is the one idea you want people to remember. The simulated panel reacted to proof and price more than to big promises, so this version says less and shows more.",
+      "how": [
+       "Say the one-line pitch aloud to five people",
+       "Ask each person to repeat it back",
+       "Change the canvas if real customers disagree with the panel"
+      ],
+      "blocks": [
+       {
+        "type": "text",
+        "text": "{name}: {idea}."
+       },
+       {
+        "type": "heading",
+        "text": "What changed"
+       },
+       {
+        "type": "table",
+        "head": [
+         "Before",
+         "After",
+         "Because"
+        ],
+        "rows": [
+         [
+          "Everyone is a customer",
+          "Families in {city}",
+          "A narrow start is easier to reach and learn from"
+         ],
+         [
+          "One large pack",
+          "Trial pack first",
+          "New buyers want a small first step"
+         ],
+         [
+          "Big claims",
+          "Proof people can check",
+          "The panel did not trust promises"
+         ]
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Still to prove with real people"
+       },
+       {
+        "type": "list",
+        "items": [
+         "Will they order again within a month?",
+         "Will they pay the price you need?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "registration",
+     "stage": "register",
+     "agent": "compliance",
+     "segment": "legal",
+     "title": "Company type and registration checklist",
+     "content": {
+      "why": "Registering a company separates you from the business. If something goes wrong, the company is responsible first, not your savings. The order matters, because later steps ask for papers from the earlier ones.",
+      "how": [
+       "Pick two or three names and check that they are free on the MCA portal",
+       "Collect identity proof, address proof and photographs for every director",
+       "Follow the checklist in order",
+       "Book one hour with a CA to review the file before you submit anything"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "Recommended: private limited company"
+       },
+       {
+        "type": "text",
+        "text": "It suits a business that plans to raise money or bring in a co-founder, because ownership is held in shares. If you plan to stay small, ask your CA whether an LLP or a sole proprietorship would cost less to run.",
+        "cites": [
+         "mca"
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Registrations, in order"
+       },
+       {
+        "type": "steps",
+        "items": [
+         {
+          "title": "Register the company",
+          "detail": "Director identity proofs, registered office address, proposed names. Verify time and fees on the official portal.",
+          "cites": [
+           "mca"
+          ]
+         },
+         {
+          "title": "Get the food business licence",
+          "detail": "Kitchen address, product list, food safety plan. The category depends on your size, so verify it on the official portal.",
+          "cites": [
+           "fssai"
+          ]
+         },
+         {
+          "title": "Check whether you need GST registration",
+          "detail": "Company PAN, address proof, bank details. Confirm with a CA before your first sale.",
+          "cites": [
+           "gst"
+          ]
+         },
+         {
+          "title": "Register as a small enterprise on Udyam",
+          "detail": "Aadhaar and PAN details. Check which benefits apply to your kind of business.",
+          "cites": [
+           "udyam"
+          ]
+         },
+         {
+          "title": "Apply for startup recognition",
+          "detail": "Company documents and a short note on what is new about the business.",
+          "cites": [
+           "dpiit"
+          ]
+         }
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Check before you print any packets"
+       },
+       {
+        "type": "text",
+        "text": "Some words on food labels, such as “organic”, are regulated. Check every claim before you print it.",
+        "cites": [
+         "organic"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "calendar",
+     "stage": "comply",
+     "agent": "compliance",
+     "segment": "legal",
+     "title": "Yearly compliance calendar",
+     "content": {
+      "why": "Registering is the start, not the finish. A company has filings to make every year, even in a year with no sales. A calendar prevents most missed deadlines.",
+      "how": [
+       "Ask your CA to write the exact due dates beside each line",
+       "Add a reminder two weeks before each date",
+       "Keep every receipt in this file"
+      ],
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "What",
+         "How often",
+         "Due date",
+         "Who helps"
+        ],
+        "rows": [
+         [
+          "Company annual filings",
+          "Yearly",
+          "Verify on the MCA portal",
+          "CA or company secretary"
+         ],
+         [
+          "Income tax return",
+          "Yearly",
+          "Verify on the income tax portal",
+          "CA"
+         ],
+         [
+          "GST returns, if registered",
+          "Verify on the GST portal",
+          "Verify on the GST portal",
+          "CA"
+         ],
+         [
+          "Food licence renewal",
+          "As printed on the licence",
+          "Verify on the FoSCoS portal",
+          "You"
+         ],
+         [
+          "Board meetings and minutes",
+          "Through the year",
+          "Confirm with your CA",
+          "Company secretary"
+         ]
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Not covered by the knowledge base yet"
+       },
+       {
+        "type": "list",
+        "items": [
+         "Local licence rules for {city}",
+         "Labour registrations once you hire staff"
+        ]
+       },
+       {
+        "type": "text",
+        "text": "Use these portals to confirm each date.",
+        "cites": [
+         "mca",
+         "gst",
+         "fssai"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "privacy",
+     "stage": "comply",
+     "agent": "compliance",
+     "segment": "legal",
+     "title": "Privacy policy draft",
+     "content": {
+      "why": "People should know what you keep about them and why. A short, honest policy builds trust, and Indian data protection law expects clear consent.",
+      "how": [
+       "Delete any line that is not true for you",
+       "Add a real email address for privacy questions",
+       "Ask a lawyer to review it before you publish"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "What we collect"
+       },
+       {
+        "type": "text",
+        "text": "Your name, phone number and delivery address when you place an order."
+       },
+       {
+        "type": "heading",
+        "text": "Why we collect it"
+       },
+       {
+        "type": "text",
+        "text": "So that {name} can deliver your order and answer your questions."
+       },
+       {
+        "type": "heading",
+        "text": "Your choices"
+       },
+       {
+        "type": "text",
+        "text": "You can ask us to show, correct or delete your information at any time by writing to us.",
+        "cites": [
+         "dpdp"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "brand-brief",
+     "stage": "launch",
+     "agent": "marketing",
+     "segment": "marketing",
+     "title": "Brand brief",
+     "content": {
+      "why": "A brand is what people expect before they try you. Deciding the voice and promise once makes every post, page and reply feel like one company.",
+      "how": [
+       "Read the examples aloud and change any line you would never say",
+       "Share this page with anyone who designs or writes for you",
+       "Choose a logo in the pitch kit"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "Our promise"
+       },
+       {
+        "type": "text",
+        "text": "Food you recognise, made by people you can meet."
+       },
+       {
+        "type": "heading",
+        "text": "How we sound"
+       },
+       {
+        "type": "table",
+        "head": [
+         "We say",
+         "We do not say"
+        ],
+        "rows": [
+         [
+          "Here is what is inside",
+          "100% natural goodness"
+         ],
+         [
+          "Made in {city}",
+          "World-class quality"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "landing-copy",
+     "stage": "launch",
+     "agent": "marketing",
+     "segment": "marketing",
+     "title": "Landing page copy",
+     "content": {
+      "why": "Most visitors decide in a few seconds whether a page is for them. Say what it is, who it is for and what to do next.",
+      "how": [
+       "Add your real price",
+       "Add one clear photo or screenshot",
+       "Send the page to five people and ask what the company sells"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "{idea}"
+       },
+       {
+        "type": "text",
+        "text": "Made in small batches in {city}. Every ingredient is listed on the front."
+       },
+       {
+        "type": "heading",
+        "text": "Button"
+       },
+       {
+        "type": "text",
+        "text": "Order a trial pack"
+       },
+       {
+        "type": "heading",
+        "text": "Questions people ask"
+       },
+       {
+        "type": "list",
+        "items": [
+         "What is inside?",
+         "How long does it stay fresh?",
+         "Do you deliver outside {city}?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "launch-plan",
+     "stage": "launch",
+     "agent": "marketing",
+     "segment": "marketing",
+     "title": "30-day launch plan",
+     "content": {
+      "why": "A small budget works best when it is pointed at one place and one kind of customer. This plan earns conversations first and pays for ads only after you know which message works.",
+      "how": [
+       "Block one hour a day for posts and replies",
+       "Track every order or sign-up in one simple sheet",
+       "Stop any channel that brings nothing after two weeks"
+      ],
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Days",
+         "What you do",
+         "Where",
+         "What to watch"
+        ],
+        "rows": [
+         [
+          "1 to 7",
+          "Share how the first batch is made",
+          "Instagram",
+          "Replies"
+         ],
+         [
+          "8 to 14",
+          "Run two small tastings",
+          "In person, {city}",
+          "Trial packs ordered"
+         ],
+         [
+          "15 to 21",
+          "Small ad test with your two best posts",
+          "Instagram",
+          "Cost per order"
+         ],
+         [
+          "22 to 30",
+          "Offer a monthly box to every buyer",
+          "WhatsApp",
+          "Second orders"
+         ]
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "A starting split for your ₹1,00,00,00,000"
+       },
+       {
+        "type": "table",
+        "head": [
+         "Use",
+         "Amount"
+        ],
+        "rows": [
+         [
+          "First batches and packing",
+          "₹45,00,00,000"
+         ],
+         [
+          "Registration and advice",
+          "₹20,00,00,000"
+         ],
+         [
+          "Marketing tests",
+          "₹15,00,00,000"
+         ],
+         [
+          "Kept aside for surprises",
+          "₹20,00,00,000"
+         ]
+        ]
+       },
+       {
+        "type": "text",
+        "text": "These are round starting shares, not quotes. Change them as real prices come in."
+       }
+      ]
+     }
+    },
+    {
+     "id": "pitch-kit",
+     "stage": "launch",
+     "agent": "pitch",
+     "segment": "governance",
+     "title": "Pitch kit",
+     "content": {
+      "why": "A pitch is a story with evidence. Yours should be easy to retell in one sentence.",
+      "how": [
+       "Practise the pitch until it fits in 30 seconds",
+       "Put real customer quotes on the progress slide",
+       "Practise in the investor room and fix your weakest answer"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "Elevator pitch"
+       },
+       {
+        "type": "text",
+        "text": "Families in {city} want food they can trust without giving up taste. {name} offers this: {idea}. We start in one city, with a small trial pack that leads to a monthly order."
+       },
+       {
+        "type": "heading",
+        "text": "Report outline"
+       },
+       {
+        "type": "list",
+        "items": [
+         "The problem and who has it",
+         "What we make",
+         "What customers told us",
+         "How we earn",
+         "Registration status",
+         "Launch plan and next steps"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "scheme-report",
+     "stage": "grow",
+     "agent": "scheme_matcher",
+     "segment": "governance",
+     "title": "Scheme shortlist",
+     "content": {
+      "why": "Government schemes can bring money, mentoring or easier loans. Each has its own conditions, so start with the likeliest one.",
+      "how": [
+       "Finish startup recognition first",
+       "Open each official page and read the current conditions",
+       "Apply to one scheme at a time"
+      ],
+      "blocks": [
+       {
+        "type": "steps",
+        "items": [
+         {
+          "title": "Startup India Seed Fund",
+          "detail": "Apply for startup recognition first, then pick an incubator near you.",
+          "cites": [
+           "seedfund",
+           "dpiit"
+          ]
+         },
+         {
+          "title": "MSME support through Udyam",
+          "detail": "Finish the Udyam step in your registration checklist.",
+          "cites": [
+           "udyam"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "investor-review",
+     "stage": "grow",
+     "agent": "investor_panel",
+     "segment": "governance",
+     "title": "Investor panel review",
+     "content": {
+      "why": "Hard questions are cheaper in practice than in the real room. Where the panel pushes is where your evidence is thin.",
+      "how": [
+       "Answer the six questions in the investor room",
+       "Rewrite the slide behind your weakest answer",
+       "Practise again with numbers from real customers"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "What is working"
+       },
+       {
+        "type": "list",
+        "items": [
+         "One clear first customer",
+         "A focused start in {city}"
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "What to fix"
+       },
+       {
+        "type": "list",
+        "items": [
+         "Show repeat orders, not only first orders",
+         "Work out what you earn from one customer",
+         "Explain what is hard to copy"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "script": {
+    "idea": [
+     {
+      "agent": "ceo",
+      "kind": "note",
+      "text": "File opened for {name}. We start by writing the whole business on one page."
+     },
+     {
+      "agent": "strategy",
+      "kind": "proposal",
+      "text": "Lean canvas is ready. I wrote five questions to test the weakest guesses.",
+      "files": "lean-canvas"
+     }
+    ],
+    "validate": [
+     {
+      "agent": "customer_panel",
+      "kind": "note",
+      "text": "Five simulated customers read the canvas. They want proof before promises."
+     },
+     {
+      "agent": "customer_panel",
+      "kind": "question",
+      "text": "Can we try a small pack first?"
+     },
+     {
+      "agent": "strategy",
+      "kind": "revision",
+      "text": "Narrowed the start to {city} and added a small first step for new buyers.",
+      "files": "positioning"
+     }
+    ],
+    "register": [
+     {
+      "agent": "strategy",
+      "kind": "note",
+      "text": "Handing over a food brand with a team of {team}, starting in {city}."
+     },
+     {
+      "agent": "compliance",
+      "kind": "flag",
+      "text": "Please do not print packets until every claim on the label is checked."
+     },
+     {
+      "agent": "compliance",
+      "kind": "proposal",
+      "text": "Registration checklist is ready, in the order the papers are needed.",
+      "files": "registration"
+     }
+    ],
+    "comply": [
+     {
+      "agent": "compliance",
+      "kind": "proposal",
+      "text": "Yearly calendar is ready. Your CA should write the exact due dates beside each line.",
+      "files": "calendar"
+     },
+     {
+      "agent": "compliance",
+      "kind": "proposal",
+      "text": "Privacy policy draft is ready. Have a lawyer read it before you publish.",
+      "files": "privacy"
+     }
+    ],
+    "launch": [
+     {
+      "agent": "compliance",
+      "kind": "flag",
+      "text": "Marketing, please make no claims we cannot prove."
+     },
+     {
+      "agent": "marketing",
+      "kind": "proposal",
+      "text": "Brand brief is ready, with plain words and no big claims.",
+      "files": "brand-brief"
+     },
+     {
+      "agent": "customer_panel",
+      "kind": "note",
+      "text": "We read the page draft. We wanted to know what to do next sooner."
+     },
+     {
+      "agent": "marketing",
+      "kind": "revision",
+      "text": "Shortened the page and moved the button up.",
+      "files": "landing-copy"
+     },
+     {
+      "agent": "marketing",
+      "kind": "proposal",
+      "text": "30-day plan is ready, with a starting split for your budget.",
+      "files": "launch-plan"
+     },
+     {
+      "agent": "pitch",
+      "kind": "proposal",
+      "text": "Pitch kit is ready with ten slides and three logo ideas.",
+      "files": "pitch-kit"
+     }
+    ],
+    "grow": [
+     {
+      "agent": "scheme_matcher",
+      "kind": "proposal",
+      "text": "Scheme shortlist is ready. Start at the top.",
+      "files": "scheme-report"
+     },
+     {
+      "agent": "investor_panel",
+      "kind": "question",
+      "text": "What stops a bigger company from copying this in six months?"
+     },
+     {
+      "agent": "investor_panel",
+      "kind": "proposal",
+      "text": "Review is ready. Evidence from real customers is what we want next.",
+      "files": "investor-review"
+     }
+    ]
+   },
+   "pitch": {
+    "slides": [
+     {
+      "n": 1,
+      "title": "Opening",
+      "headline": "{idea}",
+      "bullets": [
+       "{name}, {city}"
+      ],
+      "speaker_notes": "Let people taste it before you speak.",
+      "why_this_slide": "People remember what they see first."
+     },
+     {
+      "n": 2,
+      "title": "Problem",
+      "headline": "Good options are hard to find and harder to trust",
+      "bullets": [
+       "Add a real customer quote"
+      ],
+      "speaker_notes": "Tell one customer's story.",
+      "why_this_slide": "One real person is easier to believe than a market."
+     },
+     {
+      "n": 3,
+      "title": "Solution",
+      "headline": "Familiar food with nothing to hide",
+      "bullets": [
+       "Add your strongest proof"
+      ],
+      "speaker_notes": "Keep this to one sentence.",
+      "why_this_slide": "Shows the product is simple and real."
+     },
+     {
+      "n": 4,
+      "title": "Customer",
+      "headline": "Families in {city} first",
+      "bullets": [
+       "Who they are",
+       "Where you find them"
+      ],
+      "speaker_notes": "Explain why you start narrow.",
+      "why_this_slide": "A focused start sounds credible."
+     },
+     {
+      "n": 5,
+      "title": "Market",
+      "headline": "Start in one city, then follow demand",
+      "bullets": [
+       "{city} first",
+       "Then nearby cities"
+      ],
+      "speaker_notes": "Add your own customer count here.",
+      "why_this_slide": "Investors want to see how it grows."
+     },
+     {
+      "n": 6,
+      "title": "Competition",
+      "headline": "What people use today",
+      "bullets": [
+       "Name two real alternatives"
+      ],
+      "speaker_notes": "Be fair about what they do well.",
+      "why_this_slide": "Shows that you know the field."
+     },
+     {
+      "n": 7,
+      "title": "Business model",
+      "headline": "A trial pack leads to a monthly box",
+      "bullets": [
+       "Price",
+       "Cost",
+       "What you keep"
+      ],
+      "speaker_notes": "Walk through one customer, line by line.",
+      "why_this_slide": "Proves that each sale can make money."
+     },
+     {
+      "n": 8,
+      "title": "Progress",
+      "headline": "What we have learned so far",
+      "bullets": [
+       "Replace with real results"
+      ],
+      "speaker_notes": "Use real numbers only, even if small.",
+      "why_this_slide": "Evidence beats plans."
+     },
+     {
+      "n": 9,
+      "title": "Team",
+      "headline": "{founder} and a team of {team}",
+      "bullets": [
+       "What you know best",
+       "The skill you still need"
+      ],
+      "speaker_notes": "Say why you care about this problem.",
+      "why_this_slide": "Early investors back people."
+     },
+     {
+      "n": 10,
+      "title": "Ask",
+      "headline": "What we need for the next six months",
+      "bullets": [
+       "One clear request"
+      ],
+      "speaker_notes": "Ask for one thing, then stop.",
+      "why_this_slide": "A clear ask gets a clear answer."
+     }
+    ],
+    "elevator_pitch": "Families in {city} want food they can trust without giving up taste. {name} offers this: {idea}. We start in one city, with a small trial pack that leads to a monthly order.",
+    "deck_tool_prompt": "Create a 10-slide pitch deck for {name} in {city}. The business: {idea}. Slides: opening, problem, solution, customer, market, competition, business model, progress, team, ask. Short headlines, at most three bullets per slide.",
+    "palette": [
+     {
+      "name": "Leaf",
+      "hex": "#35613C"
+     },
+     {
+      "name": "Turmeric",
+      "hex": "#D99A1C"
+     },
+     {
+      "name": "Roast",
+      "hex": "#5A3420"
+     },
+     {
+      "name": "Husk",
+      "hex": "#EFE3C4"
+     }
+    ],
+    "fonts": {
+     "heading": "Baloo Thambi 2",
+     "body": "Mukta"
+    },
+    "logos": [],
+    "chosen_logo": null
+   },
+   "personas": [
+    {
+     "id": "p1",
+     "name": "Priya Raman",
+     "age": 34,
+     "context": "Bank officer in Coimbatore, packs snacks for two children"
+    },
+    {
+     "id": "p2",
+     "name": "Karthik Subramaniam",
+     "age": 27,
+     "context": "Software tester in Peelamedu, goes to the gym before work"
+    },
+    {
+     "id": "p3",
+     "name": "Lakshmi Venkatesan",
+     "age": 58,
+     "context": "Retired teacher in RS Puram, makes her own murukku"
+    },
+    {
+     "id": "p4",
+     "name": "Faizal Ahmed",
+     "age": 41,
+     "context": "Runs a stationery shop in Tiruppur, watches the monthly budget"
+    },
+    {
+     "id": "p5",
+     "name": "Divya Nair",
+     "age": 23,
+     "context": "Design student in Chennai, buys from Instagram brands"
+    }
+   ],
+   "replies": {
+    "price": [
+     {
+      "would_buy": "yes",
+      "answer": "I will pay a little more if the whole packet gets eaten. Waste is what feels expensive."
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "Show me the price per 100 grams. I compare everything that way."
+     },
+     {
+      "would_buy": "no",
+      "answer": "I can make it at home for much less, so the price has to earn its place."
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "A small pack at a fair price, yes. I will not pay double for a pretty packet."
+     },
+     {
+      "would_buy": "yes",
+      "answer": "Fine, as long as delivery does not cost more than the food."
+     }
+    ],
+    "trust": [
+     {
+      "would_buy": "maybe",
+      "answer": "I read the back, not the front. A short list I can pronounce is what I trust."
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "Give me real numbers on the label. “Healthy” on its own tells me nothing."
+     },
+     {
+      "would_buy": "no",
+      "answer": "Tell me who makes it and where. I would want to taste it first."
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "If my shopkeeper keeps it, I trust it more than an advertisement."
+     },
+     {
+      "would_buy": "yes",
+      "answer": "Show your kitchen and the people in it. That works better than any badge."
+     }
+    ],
+    "access": [
+     {
+      "would_buy": "yes",
+      "answer": "WhatsApp order, delivered before the school week starts. That would suit me."
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "I would order online once, but I need it at the shop near work to keep buying."
+     },
+     {
+      "would_buy": "no",
+      "answer": "I buy from the store I have used for twenty years. Are you there?"
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "Keep it at the shop next door. I do not order food on my phone."
+     },
+     {
+      "would_buy": "yes",
+      "answer": "Instagram link, two taps, done. If I have to call, I will forget."
+     }
+    ],
+    "general": [
+     {
+      "would_buy": "yes",
+      "answer": "If the children finish it, I will buy it every month."
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "I would try it once. Whether I buy again depends on what is in it."
+     },
+     {
+      "would_buy": "no",
+      "answer": "It would have to taste better than my own kitchen, and most packets do not."
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "Let me try a small one first, then ask me again."
+     },
+     {
+      "would_buy": "yes",
+      "answer": "I like trying new brands. Send me something worth posting."
+     }
+    ]
+   },
+   "questions": [
+    {
+     "investor": "The sceptic",
+     "angle": "Risk and competition",
+     "question": "A large snack brand can launch a millet range next month. Why would your customer still buy from you?"
+    },
+    {
+     "investor": "The tech investor",
+     "angle": "Product and scale",
+     "question": "What happens to quality when you go from one kitchen to three?"
+    },
+    {
+     "investor": "The market expert",
+     "angle": "Customers and pricing",
+     "question": "After packing and delivery, what do you keep from one trial pack?"
+    },
+    {
+     "investor": "The sceptic",
+     "angle": "Risk and competition",
+     "question": "Which one assumption would end this business if it turned out to be wrong?"
+    },
+    {
+     "investor": "The tech investor",
+     "angle": "Product and scale",
+     "question": "How will you know by day 30 that customers are coming back?"
+    },
+    {
+     "investor": "The market expert",
+     "angle": "Customers and pricing",
+     "question": "Why start in Coimbatore and not a larger city?"
+    }
+   ]
+  },
+  "tech": {
+   "documents_local": [
+    {
+     "id": "lean-canvas",
+     "stage": "idea",
+     "agent": "strategy",
+     "segment": "strategy",
+     "title": "Lean canvas and first customer",
+     "content": {
+      "why": "A lean canvas puts the whole business on one page, so weak spots show before you spend money. Every box is a guess. The ones you feel least sure about are the ones to test first.",
+      "how": [
+       "Replace anything that does not match people you know",
+       "Mark the two boxes you feel least sure about",
+       "Ask the five questions to ten real people",
+       "Write down their exact words to use later"
+      ],
+      "blocks": [
+       {
+        "type": "canvas",
+        "cells": [
+         {
+          "area": "problem",
+          "title": "Problem",
+          "items": [
+           "The job is slow and done by hand",
+           "Current tools are built for bigger companies"
+          ]
+         },
+         {
+          "area": "solution",
+          "title": "Solution",
+          "items": [
+           "{idea}"
+          ]
+         },
+         {
+          "area": "value",
+          "title": "Unique value",
+          "items": [
+           "Does one painful job well, in minutes"
+          ]
+         },
+         {
+          "area": "edge",
+          "title": "Unfair advantage",
+          "items": [
+           "You know {city} and can meet customers in person"
+          ]
+         },
+         {
+          "area": "customers",
+          "title": "Customers",
+          "items": [
+           "Small businesses in {city}"
+          ]
+         },
+         {
+          "area": "metrics",
+          "title": "Key metrics",
+          "items": [
+           "People who use it every week",
+           "Trials that turn into paying customers"
+          ]
+         },
+         {
+          "area": "channels",
+          "title": "Channels",
+          "items": [
+           "Direct visits and calls",
+           "WhatsApp and LinkedIn"
+          ]
+         },
+         {
+          "area": "costs",
+          "title": "Costs",
+          "items": [
+           "Hosting and tools",
+           "Building time",
+           "Customer support"
+          ]
+         },
+         {
+          "area": "revenue",
+          "title": "Revenue",
+          "items": [
+           "Monthly plan",
+           "Set-up help"
+          ]
+         }
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Your first customer"
+       },
+       {
+        "type": "text",
+        "text": "Picture a small business that still does this job by hand in {city}. Write down what they do today, what annoys them about it, and who they ask for advice."
+       },
+       {
+        "type": "heading",
+        "text": "Five questions to ask real customers"
+       },
+       {
+        "type": "list",
+        "items": [
+         "How do you do this job today?",
+         "How long did it take last time?",
+         "What have you already tried?",
+         "Who decides when you buy a new tool?",
+         "What would you expect to pay each month?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "positioning",
+     "stage": "validate",
+     "agent": "strategy",
+     "segment": "strategy",
+     "title": "Positioning after customer feedback",
+     "content": {
+      "why": "Positioning is the one idea you want people to remember. The simulated panel reacted to proof and price more than to big promises, so this version says less and shows more.",
+      "how": [
+       "Say the one-line pitch aloud to five people",
+       "Ask each person to repeat it back",
+       "Change the canvas if real customers disagree with the panel"
+      ],
+      "blocks": [
+       {
+        "type": "text",
+        "text": "{name}: {idea}."
+       },
+       {
+        "type": "heading",
+        "text": "What changed"
+       },
+       {
+        "type": "table",
+        "head": [
+         "Before",
+         "After",
+         "Because"
+        ],
+        "rows": [
+         [
+          "Everyone is a customer",
+          "Small businesses in {city}",
+          "A narrow start is easier to reach and learn from"
+         ],
+         [
+          "One yearly plan",
+          "Free trial, then monthly",
+          "New buyers want a small first step"
+         ],
+         [
+          "Big claims",
+          "Proof people can check",
+          "The panel did not trust promises"
+         ]
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Still to prove with real people"
+       },
+       {
+        "type": "list",
+        "items": [
+         "Will they still use it after four weeks?",
+         "Will they pay the price you need?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "registration",
+     "stage": "register",
+     "agent": "compliance",
+     "segment": "legal",
+     "title": "Company type and registration checklist",
+     "content": {
+      "why": "Registering a company separates you from the business. If something goes wrong, the company is responsible first, not your savings. The order matters, because later steps ask for papers from the earlier ones.",
+      "how": [
+       "Pick two or three names and check that they are free on the MCA portal",
+       "Collect identity proof, address proof and photographs for every director",
+       "Follow the checklist in order",
+       "Book one hour with a CA to review the file before you submit anything"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "Recommended: private limited company"
+       },
+       {
+        "type": "text",
+        "text": "It suits a business that plans to raise money or bring in a co-founder, because ownership is held in shares. If you plan to stay small, ask your CA whether an LLP or a sole proprietorship would cost less to run.",
+        "cites": [
+         "mca"
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Registrations, in order"
+       },
+       {
+        "type": "steps",
+        "items": [
+         {
+          "title": "Register the company",
+          "detail": "Director identity proofs, registered office address, proposed names. Verify time and fees on the official portal.",
+          "cites": [
+           "mca"
+          ]
+         },
+         {
+          "title": "Check whether you need GST registration",
+          "detail": "Company PAN, address proof, bank details. Confirm with a CA before your first sale.",
+          "cites": [
+           "gst"
+          ]
+         },
+         {
+          "title": "Register as a small enterprise on Udyam",
+          "detail": "Aadhaar and PAN details. Check which benefits apply to your kind of business.",
+          "cites": [
+           "udyam"
+          ]
+         },
+         {
+          "title": "Apply for startup recognition",
+          "detail": "Company documents and a short note on what is new about the business.",
+          "cites": [
+           "dpiit"
+          ]
+         }
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Check before you collect customer data"
+       },
+       {
+        "type": "text",
+        "text": "If your product stores names, phone numbers or payment details, plan how you ask for consent and keep the data safe.",
+        "cites": [
+         "dpdp"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "calendar",
+     "stage": "comply",
+     "agent": "compliance",
+     "segment": "legal",
+     "title": "Yearly compliance calendar",
+     "content": {
+      "why": "Registering is the start, not the finish. A company has filings to make every year, even in a year with no sales. A calendar prevents most missed deadlines.",
+      "how": [
+       "Ask your CA to write the exact due dates beside each line",
+       "Add a reminder two weeks before each date",
+       "Keep every receipt in this file"
+      ],
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "What",
+         "How often",
+         "Due date",
+         "Who helps"
+        ],
+        "rows": [
+         [
+          "Company annual filings",
+          "Yearly",
+          "Verify on the MCA portal",
+          "CA or company secretary"
+         ],
+         [
+          "Income tax return",
+          "Yearly",
+          "Verify on the income tax portal",
+          "CA"
+         ],
+         [
+          "GST returns, if registered",
+          "Verify on the GST portal",
+          "Verify on the GST portal",
+          "CA"
+         ],
+         [
+          "Privacy and consent review",
+          "Yearly",
+          "Set your own date",
+          "You"
+         ],
+         [
+          "Board meetings and minutes",
+          "Through the year",
+          "Confirm with your CA",
+          "Company secretary"
+         ]
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Not covered by the knowledge base yet"
+       },
+       {
+        "type": "list",
+        "items": [
+         "Local licence rules for {city}",
+         "Labour registrations once you hire staff"
+        ]
+       },
+       {
+        "type": "text",
+        "text": "Use these portals to confirm each date.",
+        "cites": [
+         "mca",
+         "gst"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "privacy",
+     "stage": "comply",
+     "agent": "compliance",
+     "segment": "legal",
+     "title": "Privacy policy draft",
+     "content": {
+      "why": "People should know what you keep about them and why. A short, honest policy builds trust, and Indian data protection law expects clear consent.",
+      "how": [
+       "Delete any line that is not true for you",
+       "Add a real email address for privacy questions",
+       "Ask a lawyer to review it before you publish"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "What we collect"
+       },
+       {
+        "type": "text",
+        "text": "Your name, email address and the information you add while using the product."
+       },
+       {
+        "type": "heading",
+        "text": "Why we collect it"
+       },
+       {
+        "type": "text",
+        "text": "So that {name} can run your account, fix problems and answer your questions."
+       },
+       {
+        "type": "heading",
+        "text": "Your choices"
+       },
+       {
+        "type": "text",
+        "text": "You can ask us to show, correct or delete your information at any time by writing to us.",
+        "cites": [
+         "dpdp"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "brand-brief",
+     "stage": "launch",
+     "agent": "marketing",
+     "segment": "marketing",
+     "title": "Brand brief",
+     "content": {
+      "why": "A brand is what people expect before they try you. Deciding the voice and promise once makes every post, page and reply feel like one company.",
+      "how": [
+       "Read the examples aloud and change any line you would never say",
+       "Share this page with anyone who designs or writes for you",
+       "Choose a logo in the pitch kit"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "Our promise"
+       },
+       {
+        "type": "text",
+        "text": "One job done properly, with help from a real person."
+       },
+       {
+        "type": "heading",
+        "text": "How we sound"
+       },
+       {
+        "type": "table",
+        "head": [
+         "We say",
+         "We do not say"
+        ],
+        "rows": [
+         [
+          "Set up in ten minutes",
+          "Next-generation platform"
+         ],
+         [
+          "Built in {city}",
+          "Industry-leading solution"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "landing-copy",
+     "stage": "launch",
+     "agent": "marketing",
+     "segment": "marketing",
+     "title": "Landing page copy",
+     "content": {
+      "why": "Most visitors decide in a few seconds whether a page is for them. Say what it is, who it is for and what to do next.",
+      "how": [
+       "Add your real price",
+       "Add one clear photo or screenshot",
+       "Send the page to five people and ask what the company sells"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "{idea}"
+       },
+       {
+        "type": "text",
+        "text": "Built for small businesses in {city}. Try it with your own work before you pay."
+       },
+       {
+        "type": "heading",
+        "text": "Button"
+       },
+       {
+        "type": "text",
+        "text": "Start a free trial"
+       },
+       {
+        "type": "heading",
+        "text": "Questions people ask"
+       },
+       {
+        "type": "list",
+        "items": [
+         "How long does set-up take?",
+         "Can I take my data with me?",
+         "What happens after the trial?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "launch-plan",
+     "stage": "launch",
+     "agent": "marketing",
+     "segment": "marketing",
+     "title": "30-day launch plan",
+     "content": {
+      "why": "A small budget works best when it is pointed at one place and one kind of customer. This plan earns conversations first and pays for ads only after you know which message works.",
+      "how": [
+       "Block one hour a day for posts and replies",
+       "Track every order or sign-up in one simple sheet",
+       "Stop any channel that brings nothing after two weeks"
+      ],
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Days",
+         "What you do",
+         "Where",
+         "What to watch"
+        ],
+        "rows": [
+         [
+          "1 to 7",
+          "Show the problem and your first version",
+          "LinkedIn and WhatsApp",
+          "Replies"
+         ],
+         [
+          "8 to 14",
+          "Set up five customers yourself",
+          "In person, {city}",
+          "Trials started"
+         ],
+         [
+          "15 to 21",
+          "Small ad test with your two best posts",
+          "LinkedIn",
+          "Cost per trial"
+         ],
+         [
+          "22 to 30",
+          "Ask every active trial to pay",
+          "WhatsApp",
+          "First payments"
+         ]
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "A starting split for your ₹1,00,00,00,000"
+       },
+       {
+        "type": "table",
+        "head": [
+         "Use",
+         "Amount"
+        ],
+        "rows": [
+         [
+          "Building and hosting",
+          "₹45,00,00,000"
+         ],
+         [
+          "Registration and advice",
+          "₹20,00,00,000"
+         ],
+         [
+          "Marketing tests",
+          "₹15,00,00,000"
+         ],
+         [
+          "Kept aside for surprises",
+          "₹20,00,00,000"
+         ]
+        ]
+       },
+       {
+        "type": "text",
+        "text": "These are round starting shares, not quotes. Change them as real prices come in."
+       }
+      ]
+     }
+    },
+    {
+     "id": "pitch-kit",
+     "stage": "launch",
+     "agent": "pitch",
+     "segment": "governance",
+     "title": "Pitch kit",
+     "content": {
+      "why": "A pitch is a story with evidence. Yours should be easy to retell in one sentence.",
+      "how": [
+       "Practise the pitch until it fits in 30 seconds",
+       "Put real customer quotes on the progress slide",
+       "Practise in the investor room and fix your weakest answer"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "Elevator pitch"
+       },
+       {
+        "type": "text",
+        "text": "Small businesses in {city} lose hours to work that should be simple. {name} offers this: {idea}. We start in one city, with a free trial that leads to a monthly plan."
+       },
+       {
+        "type": "heading",
+        "text": "Report outline"
+       },
+       {
+        "type": "list",
+        "items": [
+         "The problem and who has it",
+         "What we make",
+         "What customers told us",
+         "How we earn",
+         "Registration status",
+         "Launch plan and next steps"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "scheme-report",
+     "stage": "grow",
+     "agent": "scheme_matcher",
+     "segment": "governance",
+     "title": "Scheme shortlist",
+     "content": {
+      "why": "Government schemes can bring money, mentoring or easier loans. Each has its own conditions, so start with the likeliest one.",
+      "how": [
+       "Finish startup recognition first",
+       "Open each official page and read the current conditions",
+       "Apply to one scheme at a time"
+      ],
+      "blocks": [
+       {
+        "type": "steps",
+        "items": [
+         {
+          "title": "StartupTN programmes",
+          "detail": "Create a StartupTN profile and look for open calls.",
+          "cites": [
+           "startuptn"
+          ]
+         },
+         {
+          "title": "Startup India Seed Fund",
+          "detail": "Apply for startup recognition first, then pick an incubator near you.",
+          "cites": [
+           "seedfund",
+           "dpiit"
+          ]
+         },
+         {
+          "title": "MSME support through Udyam",
+          "detail": "Finish the Udyam step in your registration checklist.",
+          "cites": [
+           "udyam"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "investor-review",
+     "stage": "grow",
+     "agent": "investor_panel",
+     "segment": "governance",
+     "title": "Investor panel review",
+     "content": {
+      "why": "Hard questions are cheaper in practice than in the real room. Where the panel pushes is where your evidence is thin.",
+      "how": [
+       "Answer the six questions in the investor room",
+       "Rewrite the slide behind your weakest answer",
+       "Practise again with numbers from real customers"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "What is working"
+       },
+       {
+        "type": "list",
+        "items": [
+         "One clear first customer",
+         "A focused start in {city}"
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "What to fix"
+       },
+       {
+        "type": "list",
+        "items": [
+         "Show weekly use, not only sign-ups",
+         "Work out what you earn from one customer",
+         "Explain what is hard to copy"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "documents_other": [
+    {
+     "id": "lean-canvas",
+     "stage": "idea",
+     "agent": "strategy",
+     "segment": "strategy",
+     "title": "Lean canvas and first customer",
+     "content": {
+      "why": "A lean canvas puts the whole business on one page, so weak spots show before you spend money. Every box is a guess. The ones you feel least sure about are the ones to test first.",
+      "how": [
+       "Replace anything that does not match people you know",
+       "Mark the two boxes you feel least sure about",
+       "Ask the five questions to ten real people",
+       "Write down their exact words to use later"
+      ],
+      "blocks": [
+       {
+        "type": "canvas",
+        "cells": [
+         {
+          "area": "problem",
+          "title": "Problem",
+          "items": [
+           "The job is slow and done by hand",
+           "Current tools are built for bigger companies"
+          ]
+         },
+         {
+          "area": "solution",
+          "title": "Solution",
+          "items": [
+           "{idea}"
+          ]
+         },
+         {
+          "area": "value",
+          "title": "Unique value",
+          "items": [
+           "Does one painful job well, in minutes"
+          ]
+         },
+         {
+          "area": "edge",
+          "title": "Unfair advantage",
+          "items": [
+           "You know {city} and can meet customers in person"
+          ]
+         },
+         {
+          "area": "customers",
+          "title": "Customers",
+          "items": [
+           "Small businesses in {city}"
+          ]
+         },
+         {
+          "area": "metrics",
+          "title": "Key metrics",
+          "items": [
+           "People who use it every week",
+           "Trials that turn into paying customers"
+          ]
+         },
+         {
+          "area": "channels",
+          "title": "Channels",
+          "items": [
+           "Direct visits and calls",
+           "WhatsApp and LinkedIn"
+          ]
+         },
+         {
+          "area": "costs",
+          "title": "Costs",
+          "items": [
+           "Hosting and tools",
+           "Building time",
+           "Customer support"
+          ]
+         },
+         {
+          "area": "revenue",
+          "title": "Revenue",
+          "items": [
+           "Monthly plan",
+           "Set-up help"
+          ]
+         }
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Your first customer"
+       },
+       {
+        "type": "text",
+        "text": "Picture a small business that still does this job by hand in {city}. Write down what they do today, what annoys them about it, and who they ask for advice."
+       },
+       {
+        "type": "heading",
+        "text": "Five questions to ask real customers"
+       },
+       {
+        "type": "list",
+        "items": [
+         "How do you do this job today?",
+         "How long did it take last time?",
+         "What have you already tried?",
+         "Who decides when you buy a new tool?",
+         "What would you expect to pay each month?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "positioning",
+     "stage": "validate",
+     "agent": "strategy",
+     "segment": "strategy",
+     "title": "Positioning after customer feedback",
+     "content": {
+      "why": "Positioning is the one idea you want people to remember. The simulated panel reacted to proof and price more than to big promises, so this version says less and shows more.",
+      "how": [
+       "Say the one-line pitch aloud to five people",
+       "Ask each person to repeat it back",
+       "Change the canvas if real customers disagree with the panel"
+      ],
+      "blocks": [
+       {
+        "type": "text",
+        "text": "{name}: {idea}."
+       },
+       {
+        "type": "heading",
+        "text": "What changed"
+       },
+       {
+        "type": "table",
+        "head": [
+         "Before",
+         "After",
+         "Because"
+        ],
+        "rows": [
+         [
+          "Everyone is a customer",
+          "Small businesses in {city}",
+          "A narrow start is easier to reach and learn from"
+         ],
+         [
+          "One yearly plan",
+          "Free trial, then monthly",
+          "New buyers want a small first step"
+         ],
+         [
+          "Big claims",
+          "Proof people can check",
+          "The panel did not trust promises"
+         ]
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Still to prove with real people"
+       },
+       {
+        "type": "list",
+        "items": [
+         "Will they still use it after four weeks?",
+         "Will they pay the price you need?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "registration",
+     "stage": "register",
+     "agent": "compliance",
+     "segment": "legal",
+     "title": "Company type and registration checklist",
+     "content": {
+      "why": "Registering a company separates you from the business. If something goes wrong, the company is responsible first, not your savings. The order matters, because later steps ask for papers from the earlier ones.",
+      "how": [
+       "Pick two or three names and check that they are free on the MCA portal",
+       "Collect identity proof, address proof and photographs for every director",
+       "Follow the checklist in order",
+       "Book one hour with a CA to review the file before you submit anything"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "Recommended: private limited company"
+       },
+       {
+        "type": "text",
+        "text": "It suits a business that plans to raise money or bring in a co-founder, because ownership is held in shares. If you plan to stay small, ask your CA whether an LLP or a sole proprietorship would cost less to run.",
+        "cites": [
+         "mca"
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Registrations, in order"
+       },
+       {
+        "type": "steps",
+        "items": [
+         {
+          "title": "Register the company",
+          "detail": "Director identity proofs, registered office address, proposed names. Verify time and fees on the official portal.",
+          "cites": [
+           "mca"
+          ]
+         },
+         {
+          "title": "Check whether you need GST registration",
+          "detail": "Company PAN, address proof, bank details. Confirm with a CA before your first sale.",
+          "cites": [
+           "gst"
+          ]
+         },
+         {
+          "title": "Register as a small enterprise on Udyam",
+          "detail": "Aadhaar and PAN details. Check which benefits apply to your kind of business.",
+          "cites": [
+           "udyam"
+          ]
+         },
+         {
+          "title": "Apply for startup recognition",
+          "detail": "Company documents and a short note on what is new about the business.",
+          "cites": [
+           "dpiit"
+          ]
+         }
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Check before you collect customer data"
+       },
+       {
+        "type": "text",
+        "text": "If your product stores names, phone numbers or payment details, plan how you ask for consent and keep the data safe.",
+        "cites": [
+         "dpdp"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "calendar",
+     "stage": "comply",
+     "agent": "compliance",
+     "segment": "legal",
+     "title": "Yearly compliance calendar",
+     "content": {
+      "why": "Registering is the start, not the finish. A company has filings to make every year, even in a year with no sales. A calendar prevents most missed deadlines.",
+      "how": [
+       "Ask your CA to write the exact due dates beside each line",
+       "Add a reminder two weeks before each date",
+       "Keep every receipt in this file"
+      ],
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "What",
+         "How often",
+         "Due date",
+         "Who helps"
+        ],
+        "rows": [
+         [
+          "Company annual filings",
+          "Yearly",
+          "Verify on the MCA portal",
+          "CA or company secretary"
+         ],
+         [
+          "Income tax return",
+          "Yearly",
+          "Verify on the income tax portal",
+          "CA"
+         ],
+         [
+          "GST returns, if registered",
+          "Verify on the GST portal",
+          "Verify on the GST portal",
+          "CA"
+         ],
+         [
+          "Privacy and consent review",
+          "Yearly",
+          "Set your own date",
+          "You"
+         ],
+         [
+          "Board meetings and minutes",
+          "Through the year",
+          "Confirm with your CA",
+          "Company secretary"
+         ]
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "Not covered by the knowledge base yet"
+       },
+       {
+        "type": "list",
+        "items": [
+         "Local licence rules for {city}",
+         "Labour registrations once you hire staff"
+        ]
+       },
+       {
+        "type": "text",
+        "text": "Use these portals to confirm each date.",
+        "cites": [
+         "mca",
+         "gst"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "privacy",
+     "stage": "comply",
+     "agent": "compliance",
+     "segment": "legal",
+     "title": "Privacy policy draft",
+     "content": {
+      "why": "People should know what you keep about them and why. A short, honest policy builds trust, and Indian data protection law expects clear consent.",
+      "how": [
+       "Delete any line that is not true for you",
+       "Add a real email address for privacy questions",
+       "Ask a lawyer to review it before you publish"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "What we collect"
+       },
+       {
+        "type": "text",
+        "text": "Your name, email address and the information you add while using the product."
+       },
+       {
+        "type": "heading",
+        "text": "Why we collect it"
+       },
+       {
+        "type": "text",
+        "text": "So that {name} can run your account, fix problems and answer your questions."
+       },
+       {
+        "type": "heading",
+        "text": "Your choices"
+       },
+       {
+        "type": "text",
+        "text": "You can ask us to show, correct or delete your information at any time by writing to us.",
+        "cites": [
+         "dpdp"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "brand-brief",
+     "stage": "launch",
+     "agent": "marketing",
+     "segment": "marketing",
+     "title": "Brand brief",
+     "content": {
+      "why": "A brand is what people expect before they try you. Deciding the voice and promise once makes every post, page and reply feel like one company.",
+      "how": [
+       "Read the examples aloud and change any line you would never say",
+       "Share this page with anyone who designs or writes for you",
+       "Choose a logo in the pitch kit"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "Our promise"
+       },
+       {
+        "type": "text",
+        "text": "One job done properly, with help from a real person."
+       },
+       {
+        "type": "heading",
+        "text": "How we sound"
+       },
+       {
+        "type": "table",
+        "head": [
+         "We say",
+         "We do not say"
+        ],
+        "rows": [
+         [
+          "Set up in ten minutes",
+          "Next-generation platform"
+         ],
+         [
+          "Built in {city}",
+          "Industry-leading solution"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "landing-copy",
+     "stage": "launch",
+     "agent": "marketing",
+     "segment": "marketing",
+     "title": "Landing page copy",
+     "content": {
+      "why": "Most visitors decide in a few seconds whether a page is for them. Say what it is, who it is for and what to do next.",
+      "how": [
+       "Add your real price",
+       "Add one clear photo or screenshot",
+       "Send the page to five people and ask what the company sells"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "{idea}"
+       },
+       {
+        "type": "text",
+        "text": "Built for small businesses in {city}. Try it with your own work before you pay."
+       },
+       {
+        "type": "heading",
+        "text": "Button"
+       },
+       {
+        "type": "text",
+        "text": "Start a free trial"
+       },
+       {
+        "type": "heading",
+        "text": "Questions people ask"
+       },
+       {
+        "type": "list",
+        "items": [
+         "How long does set-up take?",
+         "Can I take my data with me?",
+         "What happens after the trial?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "launch-plan",
+     "stage": "launch",
+     "agent": "marketing",
+     "segment": "marketing",
+     "title": "30-day launch plan",
+     "content": {
+      "why": "A small budget works best when it is pointed at one place and one kind of customer. This plan earns conversations first and pays for ads only after you know which message works.",
+      "how": [
+       "Block one hour a day for posts and replies",
+       "Track every order or sign-up in one simple sheet",
+       "Stop any channel that brings nothing after two weeks"
+      ],
+      "blocks": [
+       {
+        "type": "table",
+        "head": [
+         "Days",
+         "What you do",
+         "Where",
+         "What to watch"
+        ],
+        "rows": [
+         [
+          "1 to 7",
+          "Show the problem and your first version",
+          "LinkedIn and WhatsApp",
+          "Replies"
+         ],
+         [
+          "8 to 14",
+          "Set up five customers yourself",
+          "In person, {city}",
+          "Trials started"
+         ],
+         [
+          "15 to 21",
+          "Small ad test with your two best posts",
+          "LinkedIn",
+          "Cost per trial"
+         ],
+         [
+          "22 to 30",
+          "Ask every active trial to pay",
+          "WhatsApp",
+          "First payments"
+         ]
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "A starting split for your ₹1,00,00,00,000"
+       },
+       {
+        "type": "table",
+        "head": [
+         "Use",
+         "Amount"
+        ],
+        "rows": [
+         [
+          "Building and hosting",
+          "₹45,00,00,000"
+         ],
+         [
+          "Registration and advice",
+          "₹20,00,00,000"
+         ],
+         [
+          "Marketing tests",
+          "₹15,00,00,000"
+         ],
+         [
+          "Kept aside for surprises",
+          "₹20,00,00,000"
+         ]
+        ]
+       },
+       {
+        "type": "text",
+        "text": "These are round starting shares, not quotes. Change them as real prices come in."
+       }
+      ]
+     }
+    },
+    {
+     "id": "pitch-kit",
+     "stage": "launch",
+     "agent": "pitch",
+     "segment": "governance",
+     "title": "Pitch kit",
+     "content": {
+      "why": "A pitch is a story with evidence. Yours should be easy to retell in one sentence.",
+      "how": [
+       "Practise the pitch until it fits in 30 seconds",
+       "Put real customer quotes on the progress slide",
+       "Practise in the investor room and fix your weakest answer"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "Elevator pitch"
+       },
+       {
+        "type": "text",
+        "text": "Small businesses in {city} lose hours to work that should be simple. {name} offers this: {idea}. We start in one city, with a free trial that leads to a monthly plan."
+       },
+       {
+        "type": "heading",
+        "text": "Report outline"
+       },
+       {
+        "type": "list",
+        "items": [
+         "The problem and who has it",
+         "What we make",
+         "What customers told us",
+         "How we earn",
+         "Registration status",
+         "Launch plan and next steps"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "scheme-report",
+     "stage": "grow",
+     "agent": "scheme_matcher",
+     "segment": "governance",
+     "title": "Scheme shortlist",
+     "content": {
+      "why": "Government schemes can bring money, mentoring or easier loans. Each has its own conditions, so start with the likeliest one.",
+      "how": [
+       "Finish startup recognition first",
+       "Open each official page and read the current conditions",
+       "Apply to one scheme at a time"
+      ],
+      "blocks": [
+       {
+        "type": "steps",
+        "items": [
+         {
+          "title": "Startup India Seed Fund",
+          "detail": "Apply for startup recognition first, then pick an incubator near you.",
+          "cites": [
+           "seedfund",
+           "dpiit"
+          ]
+         },
+         {
+          "title": "MSME support through Udyam",
+          "detail": "Finish the Udyam step in your registration checklist.",
+          "cites": [
+           "udyam"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "investor-review",
+     "stage": "grow",
+     "agent": "investor_panel",
+     "segment": "governance",
+     "title": "Investor panel review",
+     "content": {
+      "why": "Hard questions are cheaper in practice than in the real room. Where the panel pushes is where your evidence is thin.",
+      "how": [
+       "Answer the six questions in the investor room",
+       "Rewrite the slide behind your weakest answer",
+       "Practise again with numbers from real customers"
+      ],
+      "blocks": [
+       {
+        "type": "heading",
+        "text": "What is working"
+       },
+       {
+        "type": "list",
+        "items": [
+         "One clear first customer",
+         "A focused start in {city}"
+        ]
+       },
+       {
+        "type": "heading",
+        "text": "What to fix"
+       },
+       {
+        "type": "list",
+        "items": [
+         "Show weekly use, not only sign-ups",
+         "Work out what you earn from one customer",
+         "Explain what is hard to copy"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "script": {
+    "idea": [
+     {
+      "agent": "ceo",
+      "kind": "note",
+      "text": "File opened for {name}. We start by writing the whole business on one page."
+     },
+     {
+      "agent": "strategy",
+      "kind": "proposal",
+      "text": "Lean canvas is ready. I wrote five questions to test the weakest guesses.",
+      "files": "lean-canvas"
+     }
+    ],
+    "validate": [
+     {
+      "agent": "customer_panel",
+      "kind": "note",
+      "text": "Five simulated customers read the canvas. They want proof before promises."
+     },
+     {
+      "agent": "customer_panel",
+      "kind": "question",
+      "text": "Can we try it with our own work before paying?"
+     },
+     {
+      "agent": "strategy",
+      "kind": "revision",
+      "text": "Narrowed the start to {city} and added a small first step for new buyers.",
+      "files": "positioning"
+     }
+    ],
+    "register": [
+     {
+      "agent": "strategy",
+      "kind": "note",
+      "text": "Handing over a tech startup with a team of {team}, starting in {city}."
+     },
+     {
+      "agent": "compliance",
+      "kind": "flag",
+      "text": "Please do not collect customer data until the privacy policy is approved."
+     },
+     {
+      "agent": "compliance",
+      "kind": "proposal",
+      "text": "Registration checklist is ready, in the order the papers are needed.",
+      "files": "registration"
+     }
+    ],
+    "comply": [
+     {
+      "agent": "compliance",
+      "kind": "proposal",
+      "text": "Yearly calendar is ready. Your CA should write the exact due dates beside each line.",
+      "files": "calendar"
+     },
+     {
+      "agent": "compliance",
+      "kind": "proposal",
+      "text": "Privacy policy draft is ready. Have a lawyer read it before you publish.",
+      "files": "privacy"
+     }
+    ],
+    "launch": [
+     {
+      "agent": "compliance",
+      "kind": "flag",
+      "text": "Marketing, please make no claims we cannot prove."
+     },
+     {
+      "agent": "marketing",
+      "kind": "proposal",
+      "text": "Brand brief is ready, with plain words and no big claims.",
+      "files": "brand-brief"
+     },
+     {
+      "agent": "customer_panel",
+      "kind": "note",
+      "text": "We read the page draft. We wanted to know what to do next sooner."
+     },
+     {
+      "agent": "marketing",
+      "kind": "revision",
+      "text": "Shortened the page and moved the button up.",
+      "files": "landing-copy"
+     },
+     {
+      "agent": "marketing",
+      "kind": "proposal",
+      "text": "30-day plan is ready, with a starting split for your budget.",
+      "files": "launch-plan"
+     },
+     {
+      "agent": "pitch",
+      "kind": "proposal",
+      "text": "Pitch kit is ready with ten slides and three logo ideas.",
+      "files": "pitch-kit"
+     }
+    ],
+    "grow": [
+     {
+      "agent": "scheme_matcher",
+      "kind": "proposal",
+      "text": "Scheme shortlist is ready. Start at the top.",
+      "files": "scheme-report"
+     },
+     {
+      "agent": "investor_panel",
+      "kind": "question",
+      "text": "What stops a bigger company from copying this in six months?"
+     },
+     {
+      "agent": "investor_panel",
+      "kind": "proposal",
+      "text": "Review is ready. Evidence from real customers is what we want next.",
+      "files": "investor-review"
+     }
+    ]
+   },
+   "pitch": {
+    "slides": [
+     {
+      "n": 1,
+      "title": "Opening",
+      "headline": "{idea}",
+      "bullets": [
+       "{name}, {city}"
+      ],
+      "speaker_notes": "Show the product working before you explain it.",
+      "why_this_slide": "People remember what they see first."
+     },
+     {
+      "n": 2,
+      "title": "Problem",
+      "headline": "Small teams still do this by hand",
+      "bullets": [
+       "Add a real customer quote"
+      ],
+      "speaker_notes": "Tell one customer's story.",
+      "why_this_slide": "One real person is easier to believe than a market."
+     },
+     {
+      "n": 3,
+      "title": "Solution",
+      "headline": "One job done well, in minutes",
+      "bullets": [
+       "Add your strongest proof"
+      ],
+      "speaker_notes": "Keep this to one sentence.",
+      "why_this_slide": "Shows the product is simple and real."
+     },
+     {
+      "n": 4,
+      "title": "Customer",
+      "headline": "Small businesses in {city} first",
+      "bullets": [
+       "Who they are",
+       "Where you find them"
+      ],
+      "speaker_notes": "Explain why you start narrow.",
+      "why_this_slide": "A focused start sounds credible."
+     },
+     {
+      "n": 5,
+      "title": "Market",
+      "headline": "Start in one city, then follow demand",
+      "bullets": [
+       "{city} first",
+       "Then nearby cities"
+      ],
+      "speaker_notes": "Add your own customer count here.",
+      "why_this_slide": "Investors want to see how it grows."
+     },
+     {
+      "n": 6,
+      "title": "Competition",
+      "headline": "What people use today",
+      "bullets": [
+       "Name two real alternatives"
+      ],
+      "speaker_notes": "Be fair about what they do well.",
+      "why_this_slide": "Shows that you know the field."
+     },
+     {
+      "n": 7,
+      "title": "Business model",
+      "headline": "A free trial leads to a monthly plan",
+      "bullets": [
+       "Price",
+       "Cost",
+       "What you keep"
+      ],
+      "speaker_notes": "Walk through one customer, line by line.",
+      "why_this_slide": "Proves that each sale can make money."
+     },
+     {
+      "n": 8,
+      "title": "Progress",
+      "headline": "What we have learned so far",
+      "bullets": [
+       "Replace with real results"
+      ],
+      "speaker_notes": "Use real numbers only, even if small.",
+      "why_this_slide": "Evidence beats plans."
+     },
+     {
+      "n": 9,
+      "title": "Team",
+      "headline": "{founder} and a team of {team}",
+      "bullets": [
+       "What you know best",
+       "The skill you still need"
+      ],
+      "speaker_notes": "Say why you care about this problem.",
+      "why_this_slide": "Early investors back people."
+     },
+     {
+      "n": 10,
+      "title": "Ask",
+      "headline": "What we need for the next six months",
+      "bullets": [
+       "One clear request"
+      ],
+      "speaker_notes": "Ask for one thing, then stop.",
+      "why_this_slide": "A clear ask gets a clear answer."
+     }
+    ],
+    "elevator_pitch": "Small businesses in {city} lose hours to work that should be simple. {name} offers this: {idea}. We start in one city, with a free trial that leads to a monthly plan.",
+    "deck_tool_prompt": "Create a 10-slide pitch deck for {name} in {city}. The business: {idea}. Slides: opening, problem, solution, customer, market, competition, business model, progress, team, ask. Short headlines, at most three bullets per slide.",
+    "palette": [
+     {
+      "name": "Pine",
+      "hex": "#1F4D45"
+     },
+     {
+      "name": "Signal",
+      "hex": "#F08A4B"
+     },
+     {
+      "name": "Charcoal",
+      "hex": "#2B2926"
+     },
+     {
+      "name": "Mist",
+      "hex": "#DCE7DF"
+     }
+    ],
+    "fonts": {
+     "heading": "Anek Tamil",
+     "body": "Hind Madurai"
+    },
+    "logos": [],
+    "chosen_logo": null
+   },
+   "personas": [
+    {
+     "id": "p1",
+     "name": "Meena Iyer",
+     "age": 38,
+     "context": "Runs a tailoring business with six staff"
+    },
+    {
+     "id": "p2",
+     "name": "Rahul Das",
+     "age": 29,
+     "context": "Operations lead at a small logistics firm"
+    },
+    {
+     "id": "p3",
+     "name": "Selvi Murugan",
+     "age": 52,
+     "context": "Owns a wholesale shop and keeps paper records"
+    },
+    {
+     "id": "p4",
+     "name": "Imran Khan",
+     "age": 44,
+     "context": "Accountant for a dozen local shops, careful with money"
+    },
+    {
+     "id": "p5",
+     "name": "Anjali Menon",
+     "age": 25,
+     "context": "Freelance designer who tries every new app"
+    }
+   ],
+   "replies": {
+    "price": [
+     {
+      "would_buy": "maybe",
+      "answer": "I can pay monthly if it saves me one evening a week. Not yearly, not upfront."
+     },
+     {
+      "would_buy": "yes",
+      "answer": "If it saves my team a few hours, the price is easy to explain to my manager."
+     },
+     {
+      "would_buy": "no",
+      "answer": "My notebook costs almost nothing. Why would I pay every month?"
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "Show me the total for a year, with tax. I dislike surprises."
+     },
+     {
+      "would_buy": "yes",
+      "answer": "I would pay for a solo plan. Please do not make me talk to sales."
+     }
+    ],
+    "trust": [
+     {
+      "would_buy": "maybe",
+      "answer": "My customers' phone numbers are in there. Who else can see them?"
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "Can I export everything if we leave? That is my first question."
+     },
+     {
+      "would_buy": "no",
+      "answer": "If the phone breaks, is my data gone? Paper does not crash."
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "I need to see another business like mine using it."
+     },
+     {
+      "would_buy": "yes",
+      "answer": "A clear privacy page and a real email address is enough for me."
+     }
+    ],
+    "access": [
+     {
+      "would_buy": "yes",
+      "answer": "If someone sits with me for ten minutes to set it up, I am in."
+     },
+     {
+      "would_buy": "yes",
+      "answer": "It has to work with the sheets we already use."
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "In Tamil, with big buttons, I might try it."
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "I would want a phone number for help, not a chat bot."
+     },
+     {
+      "would_buy": "yes",
+      "answer": "I will work it out myself. Just do not ask me for ten forms first."
+     }
+    ],
+    "general": [
+     {
+      "would_buy": "maybe",
+      "answer": "It sounds useful, but I would need to see it with my own work."
+     },
+     {
+      "would_buy": "yes",
+      "answer": "We have this problem every week. I would take a trial today."
+     },
+     {
+      "would_buy": "no",
+      "answer": "My way has worked for years. Tell me what goes wrong if I do nothing."
+     },
+     {
+      "would_buy": "maybe",
+      "answer": "I will wait until two of my clients say it is good."
+     },
+     {
+      "would_buy": "yes",
+      "answer": "I like it. I would try it tonight."
+     }
+    ]
+   },
+   "questions": [
+    {
+     "investor": "The sceptic",
+     "angle": "Risk and competition",
+     "question": "A larger software company can add this feature next month. Why would your customer still choose you?"
+    },
+    {
+     "investor": "The tech investor",
+     "angle": "Product and scale",
+     "question": "What breaks first when you go from ten customers to a thousand?"
+    },
+    {
+     "investor": "The market expert",
+     "angle": "Customers and pricing",
+     "question": "What does it cost you to win and support one paying customer?"
+    },
+    {
+     "investor": "The sceptic",
+     "angle": "Risk and competition",
+     "question": "Which one assumption would end this business if it turned out to be wrong?"
+    },
+    {
+     "investor": "The tech investor",
+     "angle": "Product and scale",
+     "question": "How will you know by day 30 that people are really using it?"
+    },
+    {
+     "investor": "The market expert",
+     "angle": "Customers and pricing",
+     "question": "Who signs off the purchase, and how long do they take to decide?"
+    }
+   ]
+  }
+ }
+}
