@@ -1,7 +1,7 @@
 # OneFold. Run `make setup` once, then `make dev`.
 PY := backend/.venv/bin/python
 
-.PHONY: setup migrate ingest models stop dev backend frontend test
+.PHONY: setup migrate ingest models password stop dev backend frontend test
 
 setup:
 	bash scripts/setup_mac.sh
@@ -14,6 +14,9 @@ ingest:
 
 models:
 	cd backend && .venv/bin/python -m scripts.list_models
+
+password:
+	cd backend && .venv/bin/python -m scripts.set_password
 
 stop:
 	@lsof -ti :8000 -ti :5173 | xargs kill 2>/dev/null; sleep 1; lsof -ti :8000 -ti :5173 | xargs kill -9 2>/dev/null; echo "OneFold stopped."

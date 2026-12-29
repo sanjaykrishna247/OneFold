@@ -156,6 +156,16 @@ async def minutes(company_id: int, session: AsyncSession = Depends(get_session))
     return [message_json(m) for m in rows]
 
 
+async def counts_by(s, column, owner, company_id: int) -> tuple:
+    """How many rows have each value, e.g. (("approved", 3), ("pending", 1)). Works on SQLite and Postgres alike."""
+    rows = (await s.execute(select(column, func.count()).where(owner == company_id).group_by(column))).all()
+    return tuple(sorted((str(value), n) for value, n in rows))
+
+
+# How often the stream looks for changes. Postgres (Supabase) is across the network and its free tier is shared.
+CHECK_EVERY_S = 0.4 if settings.DATABASE_URL.startswith("sqlite") else 1.0
+
+
 async def fingerprint(company_id: int) -> tuple | None:
     """Changes whenever anything the founder can see changes."""
     async with Session() as s:
@@ -163,12 +173,12 @@ async def fingerprint(company_id: int) -> tuple | None:
         if company is None:
             return None
         # Count and total text length: a reply that replaces its "thinking" line in place still counts as a change.
-        msgs = tuple((await s.execute(select(func.count(AgentMessage.id), func.coalesce(func.sum(func.length(AgentMessage.text)), 0),
-                                             func.group_concat(AgentMessage.kind)).where(AgentMessage.company_id == company_id))).one())
+        msgs = tuple((await s.execute(select(func.count(AgentMessage.id), func.coalesce(func.sum(func.length(AgentMessage.text)), 0))
+                                      .where(AgentMessage.company_id == company_id))).one()) + await counts_by(s, AgentMessage.kind, AgentMessage.company_id, company_id)
         notes = tuple((await s.execute(select(func.count(FounderNote.id), func.max(FounderNote.updated_at), func.coalesce(func.sum(func.length(FounderNote.text)), 0))
                                        .where(FounderNote.company_id == company_id, FounderNote.active.is_(True)))).one())
-        outs = (await s.execute(select(func.count(Output.id), func.coalesce(func.sum(Output.version), 0),
-                                       func.group_concat(Output.approval)).where(Output.company_id == company_id))).one()
+        outs = tuple((await s.execute(select(func.count(Output.id), func.coalesce(func.sum(Output.version), 0))
+                                      .where(Output.company_id == company_id))).one()) + await counts_by(s, Output.approval, Output.company_id, company_id)
         call = (await s.execute(select(CallLog.id, CallLog.status, CallLog.intent_status, func.length(CallLog.transcript))
                                 .where(CallLog.company_id == company_id).order_by(CallLog.id.desc()).limit(1))).first()
         return (company.running, company.paused, company.welcome_note, tuple((st.status, st.played, st.goal) for st in company.stages), msgs, notes, tuple(outs),
@@ -188,7 +198,7 @@ async def stream(company_id: int, request: Request):
             if current != last:
                 last = current
                 yield {"event": "change", "data": "{}"}
-            await asyncio.sleep(0.4)
+            await asyncio.sleep(CHECK_EVERY_S)
 
     return EventSourceResponse(events(), ping=15)
 

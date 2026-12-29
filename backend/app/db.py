@@ -1,7 +1,7 @@
-"""Async SQLAlchemy setup. SQLite for now; switching to Postgres is a DATABASE_URL change."""
+"""Async SQLAlchemy setup. SQLite on your Mac; Postgres (Supabase) when DATABASE_URL points there."""
 from collections.abc import AsyncIterator
 
-from sqlalchemy import event
+from sqlalchemy import String, event
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 from sqlalchemy.orm import DeclarativeBase
 
@@ -12,8 +12,38 @@ class Base(DeclarativeBase):
     pass
 
 
+@event.listens_for(Base, "before_insert", propagate=True)
+@event.listens_for(Base, "before_update", propagate=True)
+def _fit_strings(mapper, _connection, row) -> None:
+    """Postgres refuses text longer than a String(n) column; SQLite never checked. A model's title or a web page's
+    heading can run long, so text is cut to the column's size before it is saved, on both databases."""
+    for column in mapper.columns:
+        limit = getattr(column.type, "length", None)
+        if not limit or not isinstance(column.type, String):
+            continue
+        value = getattr(row, column.key, None)
+        if isinstance(value, str) and len(value) > limit:
+            setattr(row, column.key, value[: limit - 1] + "…")
+
+
+def database_url(url: str) -> str:
+    """Supabase and Render give `postgres://` or `postgresql://` URLs; SQLAlchemy's async driver needs
+    `postgresql+asyncpg://`. SQLite URLs pass through unchanged."""
+    for prefix in ("postgres://", "postgresql://"):
+        if url.startswith(prefix):
+            return "postgresql+asyncpg://" + url[len(prefix):]
+    return url
+
+
 def make_engine(url: str):
-    engine = create_async_engine(url, connect_args={"timeout": 30} if url.startswith("sqlite") else {})
+    url = database_url(url)
+    if url.startswith("sqlite"):
+        engine = create_async_engine(url, connect_args={"timeout": 30})
+    else:
+        # Postgres (Supabase). The pooler hands each query to any connection, so asyncpg must not cache prepared
+        # statements; pre-ping drops connections the pooler closed; a small pool stays under the free-tier limit.
+        engine = create_async_engine(url, pool_pre_ping=True, pool_size=5, max_overflow=5, pool_recycle=1800,
+                                     connect_args={"statement_cache_size": 0, "command_timeout": 60})
     if url.startswith("sqlite"):
         @event.listens_for(engine.sync_engine, "connect")
         def _pragmas(conn, _record):  # WAL lets the runner write while requests read
@@ -63,7 +93,10 @@ def add_new_columns(conn) -> None:
             default = ""
             if column.default is not None and getattr(column.default, "is_scalar", False):
                 value = column.default.arg
-                default = f" DEFAULT {int(value) if isinstance(value, bool) else repr(value)}"
+                if isinstance(value, bool):  # Postgres wants true/false, SQLite 1/0
+                    default = f" DEFAULT {str(value).lower() if conn.dialect.name == 'postgresql' else int(value)}"
+                else:
+                    default = f" DEFAULT {repr(value)}"
             conn.execute(text(f'ALTER TABLE {table.name} ADD COLUMN "{column.name}" {kind}{default}'))
 
 

@@ -1,0 +1,52 @@
+# Render blueprint for the OneFold backend (FastAPI). Render: New > Blueprint > pick this repo.
+# Secrets are marked sync: false, so Render asks for them in its dashboard; none are stored here.
+services:
+  - type: web
+    name: onefold-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    region: singapore              # Render's closest region to the Supabase project in Mumbai
+    buildCommand: pip install -r requirements.txt
+    # --proxy-headers: Render sits in front, so the real visitor address (for the sign-in lock) is in X-Forwarded-For.
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips "*"
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: DATABASE_URL          # Supabase > Connect > Session pooler URI (port 5432)
+        sync: false
+      - key: NVIDIA_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        sync: false
+      - key: LLM_MODEL_FAST
+        sync: false
+      - key: LLM_MODEL_TOOLS
+        value: nvidia/nemotron-3.5-lightning-30b-a3b
+      - key: FIRECRAWL_API_KEY
+        sync: false
+      - key: VOICE_PROVIDER
+        sync: false
+      - key: BOLNA_API_KEY
+        sync: false
+      - key: BOLNA_AGENT_ID
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: RESEND_FROM
+        value: OneFold <onboarding@resend.dev>
+      - key: LOGIN_EMAIL
+        sync: false
+      - key: LOGIN_PASSWORD_HASH
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: APP_URL               # your Vercel address, for links in emails
+        sync: false
+      - key: FRONTEND_ORIGINS      # the same Vercel address, so the live stream may connect
+        sync: false
+      - key: DEMO_MODE
+        value: "false"

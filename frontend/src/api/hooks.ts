@@ -3,7 +3,7 @@ import { useEffect } from "react";
 import { useNavigate, useOutletContext } from "react-router-dom";
 import { useCurrentFile } from "../lib/currentFile";
 import { useUi } from "../lib/ui";
-import { api } from "./client";
+import { api, STREAM_ORIGIN } from "./client";
 import type { Company } from "./types";
 
 export function useCompanyQuery() {
@@ -39,10 +39,21 @@ export function useLiveUpdates(id: number | null) {
   const open = useCurrentFile((s) => s.open);
   useEffect(() => {
     if (!id) return;
-    const source = new EventSource(api.streamUrl(id));
-    source.addEventListener("change", () => void client.invalidateQueries({ predicate: (q) => q.queryKey[0] !== "sources" && q.queryKey[0] !== "health" }));
-    source.addEventListener("gone", () => { source.close(); open(null); });
-    return () => source.close();
+    let source: EventSource | null = null, stopped = false, opened = false, retry: ReturnType<typeof setTimeout> | undefined;
+    const refresh = () => void client.invalidateQueries({ predicate: (q) => q.queryKey[0] !== "sources" && q.queryKey[0] !== "health" });
+    const connect = async () => {
+      const pass = STREAM_ORIGIN ? (await api.streamPass(id).catch(() => null))?.pass : null;
+      if (stopped) return;
+      source = new EventSource(api.streamUrl(id, pass));
+      source.onopen = () => { if (opened) refresh(); opened = true; }; // after a reconnect, catch up on what was missed
+      source.addEventListener("change", refresh);
+      source.addEventListener("gone", () => { source?.close(); open(null); });
+      source.onerror = () => { // the browser retries by itself unless the server refused (e.g. the pass expired)
+        if (source?.readyState === EventSource.CLOSED && !stopped) retry = setTimeout(connect, 5000);
+      };
+    };
+    void connect();
+    return () => { stopped = true; clearTimeout(retry); source?.close(); };
   }, [id, client, open]);
 }
 

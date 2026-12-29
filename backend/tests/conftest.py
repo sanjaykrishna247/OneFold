@@ -3,11 +3,14 @@ import tempfile
 
 # Settings are read at import, so the test database and template speed are set first.
 _db = tempfile.mkdtemp()
-os.environ.update(DATABASE_URL=f"sqlite+aiosqlite:///{_db}/test.db", NVIDIA_API_KEY="", TEMPLATE_DELAY_S="0", DEMO_MODE="false",
+# TEST_DATABASE_URL runs the same tests on Postgres, e.g. before deploying to Supabase.
+os.environ.update(DATABASE_URL=os.environ.get("TEST_DATABASE_URL") or f"sqlite+aiosqlite:///{_db}/test.db", NVIDIA_API_KEY="", TEMPLATE_DELAY_S="0", DEMO_MODE="false",
                   # Never place a real call or send a real email from a test, whatever .env holds.
                   BOLNA_API_KEY="", BOLNA_AGENT_ID="", RESEND_API_KEY="", VOICE_PROVIDER="browser",
                   # ...and never spend Firecrawl credits: tools tests replace the Firecrawl calls with fakes.
-                  FIRECRAWL_API_KEY="")
+                  FIRECRAWL_API_KEY="",
+                  # Sign-in off unless a test turns it on (tests/test_auth.py).
+                  LOGIN_EMAIL="", LOGIN_PASSWORD_HASH="")
 
 import httpx  # noqa: E402
 import pytest  # noqa: E402

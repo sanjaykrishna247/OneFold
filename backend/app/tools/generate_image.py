@@ -30,9 +30,7 @@ async def run(tc: ToolContext, a: Args) -> Out:
         image = Image(company_id=tc.company_id, kind=a.kind, style="flux", prompt=a.prompt, seed=seed, batch=batch)
         s.add(image)
         await s.flush()
-        path = settings.STORAGE_DIR / "images" / f"{image.id}.jpg"
-        path.write_bytes(data)
-        image.path = str(path)
+        image.keep(data)
         await s.commit()
     return Out(f"Image {image.id} ({a.kind}) is saved in the Pitch kit.", f"drew a {a.kind.replace('_', ' ')} image")
 

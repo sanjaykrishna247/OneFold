@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { api } from "../api/client";
 import { useAction, useOutputs, useServer } from "../api/hooks";
+import { useAuth } from "../app/AuthGate";
 import { useCurrentFile } from "../lib/currentFile";
 import type { Company } from "../api/types";
 import { useUi } from "../lib/ui";
@@ -40,8 +41,26 @@ function Navigation({ onGo, onNewFile, mode }: { onGo?: () => void; onNewFile: (
           ? <>Departments write with {server?.models ? <span className="break-all font-semibold">{server.models.chat.split("/").pop()}</span> : "NVIDIA’s models"}{server?.demo_mode ? ", replaying saved answers" : ""}.</>
           : "Documents are drafts filled with your details. Add an NVIDIA key to .env for AI-written ones."}</p>
         <button className="link mt-2 min-h-9" onClick={onNewFile}>Start a new file</button>
+        <SignOut />
       </div>
     </>
+  );
+}
+
+/** Shown only when sign-in is on (LOGIN_EMAIL in .env). */
+function SignOut() {
+  const auth = useAuth();
+  const client = useQueryClient();
+  if (!auth?.auth_required || !auth.signed_in) return null;
+  return (
+    <p className="mt-1">
+      <span className="block truncate" title={auth.email ?? undefined}>Signed in as {auth.email}</span>
+      <button className="link min-h-9" onClick={async () => {
+        await api.signOut().catch(() => undefined);
+        client.setQueryData(["auth"], { auth_required: true, signed_in: false, email: null }); // the gate watches this
+        client.removeQueries({ predicate: (q) => q.queryKey[0] !== "auth" }); // nothing from this session stays
+      }}>Sign out</button>
+    </p>
   );
 }
 

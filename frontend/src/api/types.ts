@@ -255,3 +255,6 @@ export interface KnowledgeData {
   stale_days: number; cache_days: number; domains: string[];
 }
 export interface RefreshResult { refreshed: string[]; old: number; message: string; usage: KnowledgeData["usage"] }
+
+/* Sign-in (backend/app/auth.py) */
+export interface AuthState { auth_required: boolean; signed_in: boolean; email: string | null }

@@ -4,10 +4,12 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from sqlalchemy import func, select, update
 
-from .api import advisors, boardroom, calls, companies, knowledge, outputs, pitch
+from .api import advisors, auth, boardroom, calls, companies, knowledge, outputs, pitch
+from .auth import guard
 from .config import settings
 from .db import Session, init_db
 from .models import AgentMessage, Company, FounderNote, KnowledgeChunk, Scheme
@@ -67,7 +69,11 @@ async def lifespan(_app: FastAPI):
 
 
 app = FastAPI(title="OneFold", lifespan=lifespan)
-for module in (companies, outputs, advisors, pitch, calls, boardroom, knowledge):
+app.middleware("http")(guard)  # every /api call needs a session when LOGIN_EMAIL is set (app/auth.py)
+if origins := [o.strip().rstrip("/") for o in settings.FRONTEND_ORIGINS.split(",") if o.strip()]:
+    # Only the live stream is called from the Vercel site directly; it reads, so GET without cookies is enough.
+    app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET"], allow_credentials=False)
+for module in (auth, companies, outputs, advisors, pitch, calls, boardroom, knowledge):
     app.include_router(module.router)
 
 

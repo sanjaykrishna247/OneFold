@@ -448,3 +448,14 @@ async def test_a_scheme_reply_naming_an_unread_scheme_is_rewritten_once(api, fir
     done = await reply_to(api, cid, await send(api, cid, "@Scheme matcher which schemes fit us?"))
     assert "PMFME" in sent[-1]["messages"][-1]["content"] and sent[-1]["tools"] is None
     assert done["text"].startswith("Start with FSSAI registration") and done["meta"]["links"][0]["id"] == "P1"
+
+
+async def test_text_longer_than_its_column_is_cut_to_fit(api):
+    from app.db import Session
+    from app.models import ToolCall
+    cid = (await api.post("/api/companies/sample")).json()["id"]
+    async with Session() as s:
+        row = ToolCall(company_id=cid, agent="compliance", tool="fetch_official_page", label="read: " + "x" * 500, ok=True)
+        s.add(row)
+        await s.commit()
+        assert len(row.label) == 200 and row.label.endswith("…")

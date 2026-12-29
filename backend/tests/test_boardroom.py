@@ -383,3 +383,17 @@ async def test_a_reply_that_takes_too_long_stops_with_a_retry(api, nvidia, monke
     sent = await send(api, cid, "@Strategy who buys first?")
     done = await reply_to(api, cid, sent)
     assert done["kind"] == "failed" and done["text"] == msgs.SLOW and done["meta"]["retry"]
+
+
+async def test_the_live_stream_notices_a_new_message_and_an_approval(api):
+    from app.api.companies import fingerprint
+    cid = (await api.post("/api/companies/sample")).json()["id"]
+    before = await fingerprint(cid)
+    await api.post(f"/api/companies/{cid}/notes", json={"text": "Budget is two lakh"})
+    after_note = await fingerprint(cid)
+    assert after_note != before
+    pending = [o for o in (await api.get(f"/api/companies/{cid}/outputs")).json() if o["approval"] == "pending"]
+    if pending:
+        await api.post(f"/api/outputs/{pending[0]['id']}/approve")
+        assert await fingerprint(cid) != after_note
+    assert await fingerprint(cid + 10_000) is None

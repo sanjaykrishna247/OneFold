@@ -10,6 +10,16 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=ROOT / ".env", extra="ignore")
 
     NVIDIA_API_KEY: str = ""
+    # Sign-in (app/auth.py). Empty LOGIN_EMAIL = no sign-in, for local work. The password is stored only as a
+    # salted PBKDF2 hash: set it with `make password`, never in code.
+    LOGIN_EMAIL: str = ""
+    LOGIN_PASSWORD_HASH: str = ""
+    SESSION_SECRET: str = ""        # signs the session cookie; random per start when empty
+    SESSION_DAYS: int = 7
+    COOKIE_SECURE: bool = False     # true when the site is served over https
+    # The site's address when the frontend is on another domain (Vercel), so its live stream may reach this
+    # backend directly. Comma-separated; empty = same domain only.
+    FRONTEND_ORIGINS: str = ""
     LLM_BASE_URL: str = "https://integrate.api.nvidia.com/v1"
     LLM_MODEL: str = "nvidia/nemotron-3-ultra-550b-a55b"
     LLM_MODEL_FAST: str = "nvidia/nemotron-3-ultra-550b-a55b"
@@ -67,6 +77,10 @@ class Settings(BaseSettings):
     @property
     def bolna_ready(self) -> bool:
         return bool(self.BOLNA_API_KEY.strip() and self.BOLNA_AGENT_ID.strip())
+
+    @property
+    def auth_enabled(self) -> bool:
+        return bool(self.LOGIN_EMAIL.strip() and self.LOGIN_PASSWORD_HASH.strip())
 
     @property
     def ai_enabled(self) -> bool:

@@ -1,8 +1,11 @@
 /** Calls to the FastAPI backend. Vite forwards /api to http://localhost:8000 during development. */
 import type {
   AgentMessage, Call, FounderNote, NoteResult, NoteTag, NotesList, SentMessage, CallProvider, CallSettings, EmailItem, NewCompanyInput, ChatAnswer, Company, CompanyInput, Health_, LogoImage, Output, OutputContent, PersonaAnswer, PitchKit,
-  PitchSession, SchemeMatch, Source, StageKey, KnowledgeData, RefreshResult,
+  PitchSession, SchemeMatch, Source, StageKey, KnowledgeData, RefreshResult, AuthState,
 } from "./types";
+
+export const SIGNED_OUT = "onefold:signed-out";
+export const STREAM_ORIGIN = (import.meta.env.VITE_STREAM_ORIGIN ?? "").replace(/\/$/, "");
 
 async function call<T>(path: string, init?: { method?: string; body?: unknown }): Promise<T> {
   let res: Response;
@@ -15,6 +18,8 @@ async function call<T>(path: string, init?: { method?: string; body?: unknown })
   } catch {
     throw new Error("The OneFold server is not answering. Start it with make dev, then try again.");
   }
+  // The session ended (or never started): the sign-in gate (app/AuthGate.tsx) shows the sign-in page.
+  if (res.status === 401 && !path.startsWith("/auth/")) window.dispatchEvent(new Event(SIGNED_OUT));
   if (res.status === 204) return undefined as T;
   const data = await res.json().catch(() => null);
   if (!res.ok) throw Object.assign(new Error(data?.detail ?? `The server could not do that (error ${res.status}).`), { status: res.status });
@@ -27,6 +32,9 @@ const put = <T,>(path: string, body: unknown) => call<T>(path, { method: "PUT", 
 
 export const api = {
   health: () => call<Health_>("/health"),
+  me: () => call<AuthState>("/auth/me"),
+  signIn: (email: string, password: string) => post<{ signed_in: boolean; email: string | null }>("/auth/login", { email, password }),
+  signOut: () => post<{ signed_in: boolean }>("/auth/logout"),
   sources: () => call<Record<string, Source>>("/sources"),
   knowledge: () => call<KnowledgeData>("/knowledge"),
   refreshKnowledge: () => post<RefreshResult>("/knowledge/refresh"),
@@ -49,7 +57,11 @@ export const api = {
   editNote: (id: number, note: number, body: Partial<{ text: string; tag: NoteTag | null; active: boolean }>) =>
     call<FounderNote>(`/notes/${note}?company_id=${id}`, { method: "PATCH", body }),
   deleteNote: (id: number, note: number) => call<void>(`/notes/${note}?company_id=${id}`, { method: "DELETE" }),
-  streamUrl: (id: number) => `/api/companies/${id}/boardroom/stream`,
+  streamPass: (id: number) => call<{ pass: string | null }>(`/auth/stream-pass?company_id=${id}`),
+  /** Local: the stream goes through Vite like every call. Live: VITE_STREAM_ORIGIN is the backend (Render), because
+   * a stream through Vercel's forwarding may be held back; it carries a pass instead of the cookie. */
+  streamUrl: (id: number, pass?: string | null) =>
+    `${STREAM_ORIGIN}/api/companies/${id}/boardroom/stream${pass ? `?pass=${encodeURIComponent(pass)}` : ""}`,
 
   getOutputs: (id: number) => call<Output[]>(`/companies/${id}/outputs`),
   approve: (output: number) => post<Output>(`/outputs/${output}/approve`),

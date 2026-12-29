@@ -3,8 +3,8 @@ lists because SQLite has no vector type."""
 from datetime import datetime, timezone
 from typing import Any
 
-from sqlalchemy import JSON, Boolean, DateTime, Float, ForeignKey, Index, Integer, String, Text
-from sqlalchemy.orm import Mapped, mapped_column, relationship
+from sqlalchemy import JSON, Boolean, DateTime, Float, ForeignKey, Index, Integer, LargeBinary, String, Text
+from sqlalchemy.orm import Mapped, deferred, mapped_column, relationship
 
 from .db import Base
 
@@ -214,6 +214,9 @@ class Scheme(Base):
     verified_on: Mapped[str | None] = mapped_column(String(20), nullable=True)
 
 
+IN_DB = "db"  # Image.path when the picture is stored in Image.data
+
+
 class Image(Base):
     __tablename__ = "images"
     id: Mapped[int] = mapped_column(primary_key=True)
@@ -222,8 +225,14 @@ class Image(Base):
     style: Mapped[str] = mapped_column(String(20))  # "drawn" style name, or "flux" for a generated file
     prompt: Mapped[str] = mapped_column(Text)
     seed: Mapped[int] = mapped_column(Integer)
-    path: Mapped[str | None] = mapped_column(String(300), nullable=True)
+    path: Mapped[str | None] = mapped_column(String(300), nullable=True)  # IN_DB, or an older file on disk
+    # The JPEG itself, kept in the database so it survives hosts whose disk is wiped on restart (Render).
+    # Deferred: lists of images never load the bytes.
+    data: Mapped[bytes | None] = deferred(mapped_column(LargeBinary, nullable=True))
     batch: Mapped[int] = mapped_column(Integer, default=0)
+
+    def keep(self, jpeg: bytes) -> None:
+        self.data, self.path = jpeg, IN_DB
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
 
 

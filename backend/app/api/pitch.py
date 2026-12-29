@@ -1,8 +1,9 @@
 """Pitch kit, logo images and investor practice sessions."""
 import random
+from pathlib import Path
 
 from fastapi import APIRouter, Depends, HTTPException
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, Response
 from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
@@ -11,7 +12,7 @@ from ..config import settings
 from ..db import get_session
 from ..fallback.templates import kit
 from ..llm.nim_client import LLMError, client
-from ..models import Image, Output, PitchSession
+from ..models import IN_DB, Image, Output, PitchSession
 from ..orchestrator.context import summarise
 from ..schemas import Answer, ImageIn
 from ..services.pitch_score import score_pitch
@@ -70,9 +71,7 @@ async def generate_images(company_id: int, body: ImageIn, session: AsyncSession 
             image = Image(company_id=company_id, kind=body.kind, style="flux", prompt=prompt, seed=seed, batch=batch)
             session.add(image)
             await session.flush()
-            path = settings.STORAGE_DIR / "images" / f"{image.id}.jpg"
-            path.write_bytes(data)
-            image.path = str(path)
+            image.keep(data)
     else:
         for style, label in DRAWN:
             session.add(Image(company_id=company_id, kind=body.kind, style=style, prompt=label, seed=random.randint(1, 10**6), batch=batch))
@@ -111,6 +110,13 @@ async def image_file(image_id: int, session: AsyncSession = Depends(get_session)
     image = await session.get(Image, image_id)
     if image is None or not image.path:
         raise HTTPException(404, "No picture file for this image.")
+    if image.path == IN_DB:
+        jpeg = await session.scalar(select(Image.data).where(Image.id == image_id))
+        if not jpeg:
+            raise HTTPException(404, "No picture file for this image.")
+        return Response(jpeg, media_type="image/jpeg", headers={"Cache-Control": "private, max-age=86400"})
+    if not Path(image.path).exists():  # an older picture saved on a disk this server no longer has
+        raise HTTPException(404, "This picture was saved on another computer. Generate it again.")
     return FileResponse(image.path, media_type="image/jpeg")
 
 
